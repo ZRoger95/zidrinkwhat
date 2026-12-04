@@ -1,0 +1,10 @@
+{
+  "name": "ZiDrinkWhat",
+  "short_name": "喝什么",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#faf7f2",
+  "icons": []
+}

@@ -1,0 +1,501 @@
+[
+  {
+    "id": "oolong.dancong",
+    "name": "凤凰单丛（枞）茶",
+    "aliases": ["凤凰单丛", "单丛", "单枞（别称/文献曾用名）"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 1,
+    "parent_id": "oolong",
+    "path": ["乌龙茶", "凤凰单丛"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["凤凰山", "乌岽山", "凤西", "凤溪", "凤北", "石古坪"],
+    "aroma_type": null,
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["回甘", "山韵", "蜜韵", "耐冲泡"],
+    "aroma_tags": ["天然花香", "果香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "按 DB4451/T 4—2023 潮州工夫茶艺技术规程：泡茶器容量 90-150 mL（以 110 mL 为宜），前几道快出汤，后续逐道延长坐杯。"
+    },
+    "notes": "以凤凰水仙群体品种分离、育成的品系、品种（株系）为原料，按传统乌龙茶工艺加工，成品按各自独特自然花（果）香及丛韵、蜜韵命名。历史上 20 世纪 50 年代统购统销时期，凤凰毛茶按收购质量分为单丛、浪菜、水仙三个品级，属历史质量等级符号，不是现行独立商品品类。地理标志保护依据原国家质检总局 2010 年第 30 号公告；地方标准 DB4451/T 1—2021，国家标准 GB/T 30357.6—2017《乌龙茶 第6部分：单丛》。官方文件与国标用“丛”，“枞”为别称/曾用名。焙火以轻焙火至中轻焙火为主流取向，部分传统工艺或足火产品焙火偏高，具体批次差异见各子条目 notes。",
+    "name_basis": "地标号 DB4451/T 1—2021；国标号 GB/T 30357.6—2017",
+    "fact_flags": {"name": "geo", "flavor": "n/a"},
+    "sources": [
+      {"title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf", "type": "geo"},
+      {"title": "GB/T 30357.6—2017 乌龙茶 第6部分：单丛", "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C0D6AF30D4D2C7972955DFA2E07281CD", "type": "standard"},
+      {"title": "南方+《什么是凤凰单丛？》", "url": "https://static.nfapp.southcn.com/content/202305/17/c7690106.html", "type": "official"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.huangzhixiang",
+    "name": "黄栀香",
+    "aliases": ["黄枝香"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "黄栀香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["乌岽", "凤西", "凤溪", "凤北"],
+    "aroma_type": "栀子香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["醇厚爽口", "花香明显", "有韵味"],
+    "aroma_tags": ["黄栀花香", "栀子花香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出，避免闷出苦涩。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似黄栀（栀）子花香。代表株系：乌岽宋茶（东方红、团树叶）、大庵宋种、涂童黄枝香、杨梅叶黄枝香等，详见 T/CZTTBZ 001—2021 附录。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {"name": "geo", "flavor": "consensus"},
+    "sources": [
+      {"title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf", "type": "geo"},
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.zhilanxiang",
+    "name": "芝兰香",
+    "aliases": ["芝兰"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "芝兰香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["乌岽", "凤西", "凤北", "凤溪"],
+    "aroma_type": "芝兰香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["醇厚", "老丛山韵", "回甘"],
+    "aroma_tags": ["芝兰花香", "兰花香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似芝兰（兰）花香。代表株系：八仙（八仙过海）、宋种芝兰香、狮头芝兰香、鸡笼刊等。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {"name": "geo", "flavor": "consensus"},
+    "sources": [
+      {"title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf", "type": "geo"},
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"},
+      {"title": "澎湃新闻·政务号 茶科普：芝兰香", "url": "https://m.thepaper.cn/newsDetail_forward_16365368", "type": "official"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.yulanxiang",
+    "name": "玉兰香",
+    "aliases": ["玉兰"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "玉兰香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["凤北", "凤溪"],
+    "aroma_type": "玉兰香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["醇和", "花香尚显"],
+    "aroma_tags": ["玉兰花香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似玉兰花香。代表株系：官目石玉兰香（立民种）、金玉兰、字茅玉兰。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {"name": "geo", "flavor": "consensus"},
+    "sources": [
+      {"title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf", "type": "geo"},
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.milanxiang",
+    "name": "蜜兰香",
+    "aliases": ["蜜兰"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "蜜兰香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["乌岽", "凤西"],
+    "aroma_type": "蜜香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["醇厚鲜爽", "回甘较强", "蜜韵明显"],
+    "aroma_tags": ["兰花香", "蜜香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，兰花香中带浓厚蜜香。代表株系：蜜兰香老丛无性株系（母树 1978 年枯死，树龄约 150 年）、狮头蜜香、白叶蜜兰（白叶单丛）。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {"name": "geo", "flavor": "consensus"},
+    "sources": [
+      {"title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf", "type": "geo"},
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"},
+      {"title": "澎湃新闻·政务号 茶科普：蜜兰香", "url": "https://m.thepaper.cn/newsDetail_forward_16053487", "type": "official"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.xingrenxiang",
+    "name": "杏仁香",
+    "aliases": ["锯朵仔", "锯剁仔"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "杏仁香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["乌岽", "凤西", "凤溪"],
+    "aroma_type": "果香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["醇爽", "回甘", "滋味细腻"],
+    "aroma_tags": ["杏仁香", "坚果甜香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似杏仁、带坚果甜香。“锯朵仔（锯剁仔）”为叶片形态命名（叶片似锯齿、小而深利），与杏仁香指同一株系类群，不另设节点。代表株系：锯剁仔（乌岽湖厝，无性植株）、杏仁香（凤西乌岽脚）、金鹏杏仁香。辛甜坚果香按果香型归类。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {"name": "geo", "flavor": "consensus"},
+    "sources": [
+      {"title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf", "type": "geo"},
+      {"title": "T/CZTTBZ 002—2021 凤凰单丛（枞）茶命名规则", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528564/3842480.pdf", "type": "standard"},
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.jianghuaxiang",
+    "name": "姜花香",
+    "aliases": ["姜母香", "通天香"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "姜花香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["凤西", "凤北"],
+    "aroma_type": "果香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["甜爽", "微姜辣味", "韵味独特"],
+    "aroma_tags": ["姜花香", "微辛香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似姜花，清高浓郁，滋味甜爽中带轻微姜辣味。“通天香”在附录中既是姜花香的别称，也单独列为凤西大庵村一株系名（海拔约 1150 米，300 多年），使用时需区分。姜花辛香按果香型归类并在此说明。代表株系：姜花香（凤西中坪）、通天香（凤西大庵）、姜母香（凤北官头輋）。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {"name": "geo", "flavor": "consensus"},
+    "sources": [
+      {"title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf", "type": "geo"},
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.rouguixiang",
+    "name": "肉桂香",
+    "aliases": ["肉桂"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "肉桂香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["凤溪", "凤西"],
+    "aroma_type": "果香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["醇厚", "辛香显", "回甘"],
+    "aroma_tags": ["肉桂香", "桂皮辛香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似中药材肉桂、带桂皮辛香。注意与武夷岩茶“肉桂”品种区分，二者产区与体系不同。桂皮辛香按果香型归类并在此说明。代表株系：肉桂香（凤溪坑墘，无性植株）、山茄叶肉桂香、七星肉桂香（过江龙）。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {"name": "geo", "flavor": "consensus"},
+    "sources": [
+      {"title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf", "type": "geo"},
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.guihuaxiang",
+    "name": "桂花香",
+    "aliases": ["桂花"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "桂花香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["凤溪", "乌岽", "凤北", "凤西"],
+    "aroma_type": "桂花香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["醇和", "桂花香显"],
+    "aroma_tags": ["桂花香气"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似桂花。代表株系：群体单丛（桂花香）、乌岽桂花、官头輋桂花香、白桂花。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {"name": "geo", "flavor": "consensus"},
+    "sources": [
+      {"title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf", "type": "geo"},
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.yelaixiang",
+    "name": "夜来香",
+    "aliases": ["夜来"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "夜来香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["乌岽", "凤西"],
+    "aroma_type": "夜来香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["醇爽", "花香幽远"],
+    "aroma_tags": ["夜来香花香气", "夜合花香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似夜来香（夜合）花，幽长。代表株系：夜来香（乌岽狮头脚）、陂头夜来香、李仔坪夜来香、夜合。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {"name": "geo", "flavor": "consensus"},
+    "sources": [
+      {"title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf", "type": "geo"},
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.molixiang",
+    "name": "茉莉香",
+    "aliases": ["茉莉"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "茉莉香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["凤溪"],
+    "aroma_type": "茉莉香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["醇和", "茉莉花香显"],
+    "aroma_tags": ["茉莉花香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似茉莉花。代表株系：茉莉香（凤溪字茅）、竹溜茉莉香。另有资料以柚花香替代茉莉香列入“十大”的说法，未见于标准条文。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {"name": "geo", "flavor": "consensus"},
+    "sources": [
+      {"title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf", "type": "geo"},
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.yinhuaxiang",
+    "name": "银花香",
+    "aliases": ["鸭屎香"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "银花香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["乌岽", "坪坑头"],
+    "aroma_type": "品种香",
+    "roast_level": "轻焙火",
+    "flavor_tags": ["甘醇", "回甘力强", "汤色橙黄明亮"],
+    "aroma_tags": ["金银花类比花香", "香气浓郁持久"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "轻焙火清香型可适当降低水温；工夫茶泡法，快进快出。"
+    },
+    "notes": "非地标/团标列举的十大香型。“鸭屎香”为民间约定俗成名：母树由魏氏从乌岽山引入，种植于俗称“鸭屎土”的黄壤茶园；一说茶农怕茶树被盗而取不雅名。T/CZTTBZ 002—2021 将“鸭屎香”列入约定俗成命名条目。据产区专家与坪坑头村茶农品鉴，认为其香气近似凤凰山野生金银花，2014 年 5 月更名为“银花香”；更名后市场仍惯称鸭屎香。更名年份另有 2012 年之说，属资料冲突。标准香型枚举中无金银花香型，故 aroma_type 记品种香并在此说明。",
+    "name_basis": "民间俗名（无标准香型依据）；团标号 T/CZTTBZ 002—2021 收录约定俗成名",
+    "fact_flags": {"name": "folk", "flavor": "consensus"},
+    "sources": [
+      {"title": "T/CZTTBZ 002—2021 凤凰单丛（枞）茶命名规则", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528564/3842480.pdf", "type": "standard"},
+      {"title": "界面新闻《这 9 条凤凰单丛冷知识 70% 的潮汕人可能都不知道》", "url": "https://m.jiemian.com/article/1538435.html", "type": "enterprise"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.youhuaxiang",
+    "name": "柚花香",
+    "aliases": ["柚花"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "柚花香"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["凤北", "凤西", "乌岽"],
+    "aroma_type": "柚花香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["清醇", "花香清雅"],
+    "aroma_tags": ["柚花香气"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "不在地标与团标列举的十大香型之内，属标准附录收录的其他香型。代表株系：坑墘柚花香、官头輋柚花香、柚叶、油茶叶。另有资料以柚花香替代茉莉香列入“十大”的说法，未见于标准条文。香气、滋味为产区通行感官描述。",
+    "name_basis": "产区官方名录 T/CZTTBZ 001—2021 附录",
+    "fact_flags": {"name": "official", "flavor": "consensus"},
+    "sources": [
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.baxian",
+    "name": "八仙",
+    "aliases": ["八大仙", "八仙过海", "接种"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "八仙"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["乌岽李仔坪村"],
+    "aroma_type": "芝兰香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["甘醇爽口", "带微甜", "耐冲泡"],
+    "aroma_tags": ["芝兰花香", "高锐浓郁"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "名丛株系（文化特色命名），非独立香型，香型归属芝兰香。母树原称大乌叶；1898 年乌岽李仔坪村茶农从母树剪枝压植培育，只成活八株，八株分植各地、树形各异而品质优良，如八仙过海各显神通，1958 年命名“八仙过海”。附录档案：乌岽李仔坪村，海拔约 1050 米，无性植株约 108 年；母树已枯死，现存为无性繁育植株。香气、滋味为产区通行感官描述。",
+    "name_basis": "产区官方名录 T/CZTTBZ 001—2021 附录；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {"name": "official", "flavor": "consensus"},
+    "sources": [
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"},
+      {"title": "T/CZTTBZ 002—2021 凤凰单丛（枞）茶命名规则", "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528564/3842480.pdf", "type": "standard"},
+      {"title": "澎湃新闻·政务号 茶科普：芝兰香（八仙）", "url": "https://m.thepaper.cn/newsDetail_forward_16365368", "type": "official"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.songzhong",
+    "name": "宋种",
+    "aliases": ["宋种 1 号", "东方红", "团树叶", "大庵宋种", "大丛茶"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "宋种"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["乌岽李仔坪村", "凤西大庵村"],
+    "aroma_type": "品种香",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["老丛韵味", "回甘力强", "耐冲泡"],
+    "aroma_tags": ["随具体株系而定"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "老丛茶可按工夫茶法冲泡，前快后慢。"
+    },
+    "notes": "老丛/文化名丛类群，不是单一香型：宋种 1 号（乌岽宋茶，东方红、团树叶）归黄栀香，宋种芝兰香归芝兰香，选购与识别时应以具体株系香型为准。附录档案：乌岽李仔坪村海拔约 1150 米，树龄 600 多年，相传宋末李姓村民选育；大庵宋种（大丛茶）在凤西大庵村太平寺后，海拔约 950 米，300 多年。宋种 1 号 2016 年枯死，标本藏于潮州凤凰单丛茶博物馆，现存后代为扦插繁殖株系。树龄另有 700 余年的媒体表述，本条目采用附录档案 600 多年口径。",
+    "name_basis": "产区官方名录 T/CZTTBZ 001—2021 附录",
+    "fact_flags": {"name": "official", "flavor": "consensus"},
+    "sources": [
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"},
+      {"title": "抖音百科·宋种 1 号", "url": "https://m.baike.com/wiki/%E5%AE%8B%E7%A7%8D1%E5%8F%B7/3370339", "type": "enterprise"},
+      {"title": "广东岭南职业技术学院《凤凰单丛茶主要品种介绍 01：宋种 1 号》", "url": "http://exp.lnc.edu.cn/suite/portal/blob?key=42884618&filename=42884618.pdf", "type": "academic"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.dawuye",
+    "name": "大乌叶",
+    "aliases": ["乌叶大丛"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "大乌叶"],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": ["凤溪大路顶村"],
+    "aroma_type": "品种香",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["浓醇鲜爽", "润喉回甘"],
+    "aroma_tags": ["天然兰花香", "香气清雅"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "叶色/形态命名的株系，不是独立香型：因叶色深绿（茶农称深绿为“乌”）、叶幅大得名。香型归属存在资料冲突：T/CZTTBZ 001—2021 附录将“大乌叶”列在杏仁香型条目下（凤溪大路顶村，海拔约 670 米，无性植株）；百科类资料称其为黄枝（栀）香型。本条目按株系名处理，争议在此记录，不单列香型节点。香气、滋味为产区通行感官描述。",
+    "name_basis": "产区官方名录 T/CZTTBZ 001—2021 附录；民间叶色命名",
+    "fact_flags": {"name": "official", "flavor": "subjective"},
+    "sources": [
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"},
+      {"title": "抖音百科·大乌叶单枞", "url": "https://m.baike.com/wiki/%E5%A4%A7%E4%B9%8C%E5%8F%B6%E5%8D%95%E6%9E%9E/7052278", "type": "enterprise"}
+    ]
+  },
+  {
+    "id": "oolong.dancong.baiye",
+    "name": "白叶",
+    "aliases": ["白叶单丛", "岭头白叶"],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": ["乌龙茶", "凤凰单丛", "白叶"],
+    "region": "广东省-潮州市-饶平县",
+    "mountain": ["岭头"],
+    "aroma_type": "蜜香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": ["清醇", "蜜兰香味浓厚", "耐冲泡"],
+    "aroma_tags": ["蜜兰香", "花香清高"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "朱泥壶"],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "叶色/品种名，不是独立香型，香型归属蜜兰香（白叶蜜兰）。母树源自凤凰水仙品种群体，饶平岭头茶农选育为岭头单丛（白叶单丛），20 世纪 70 年代末 80 年代初引回凤凰茶区大面积种植，曾为凤凰茶区主栽品种。原产地关联饶平岭头，在本分片中作对照条目；引种栽培后亦见于潮安凤凰茶区。注意与乌岽李仔坪“大白叶”等黄枝香株系区分。香气、滋味为产区通行感官描述。",
+    "name_basis": "产区官方名录 T/CZTTBZ 001—2021 附录；民间叶色命名",
+    "fact_flags": {"name": "official", "flavor": "consensus"},
+    "sources": [
+      {"title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案", "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf", "type": "standard"},
+      {"title": "澎湃新闻·政务号 茶科普：蜜兰香（白叶蜜兰）", "url": "https://m.thepaper.cn/newsDetail_forward_16053487", "type": "official"},
+      {"title": "饶平县人民政府《广东饶平单丛茶文化系统保护与发展规划（2023—2035 年）》", "url": "https://www.raoping.gov.cn/attachment/0/532/532587/3853912.pdf", "type": "official"}
+    ]
+  }
+]

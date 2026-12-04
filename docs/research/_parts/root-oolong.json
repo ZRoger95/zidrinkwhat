@@ -1,0 +1,47 @@
+[
+  {
+    "id": "oolong",
+    "name": "乌龙茶（青茶）",
+    "aliases": ["青茶", "oolong tea"],
+    "category": "乌龙茶",
+    "subcategory": null,
+    "level": 0,
+    "parent_id": null,
+    "path": ["乌龙茶"],
+    "region": null,
+    "mountain": [],
+    "aroma_type": null,
+    "roast_level": null,
+    "flavor_tags": [],
+    "aroma_tags": [],
+    "brew": null,
+    "notes": "【事实口径】国家标准定义：以特定茶树品种（Camellia sinensis）鲜叶为原料，经萎凋、做青、杀青、揉捻（包揉）、干燥等特定工艺制成的产品（GB/T 30766-2014、GB/T 30357.1-2013）。按产地通行分为四大产区族：闽南乌龙、闽北乌龙、广东乌龙、台湾乌龙（GB/T 30766-2014 划分为闽南、闽北、广东、台式（湾）及其他乌龙茶）。「半发酵」为教学与贸易通行说法，发酵程度介于绿茶（不发酵）与红茶（全发酵）之间；国标未给定量发酵度区间，ISO 20716:2022 按轻/中/高氧化分型。「青茶」是乌龙茶的等同通行别名，国标规范名称为「乌龙茶」。【工艺与香型边界】传统乌龙茶工艺不做窨制；窨制花茶在 GB/T 30766-2014 中归入再加工茶，ISO 20716:2022 明确不适用于窨香/调味茶。香气按来源分品种香、工艺香、地域香、外源香四层；根节点不指定单一香型。【主观描述边界】「岩韵」「丛韵」「观音韵」等属个人化审评感受，不是标准术语，不记入客观香型字段。",
+    "name_basis": "国家标准 GB/T 30357.1-2013《乌龙茶 第1部分：基本要求》、GB/T 30766-2014《茶叶分类》",
+    "fact_flags": {
+      "name": "standard",
+      "flavor": "n/a"
+    },
+    "sources": [
+      {
+        "title": "GB/T 30357.1-2013《乌龙茶 第1部分：基本要求》（海关总署标准镜像 PDF）",
+        "url": "http://kjs.customs.gov.cn/spj/fileDir/resource/cms/article/4576890/4646904/2022102809572888615.pdf",
+        "type": "standard"
+      },
+      {
+        "title": "全国标准信息公共服务平台 · GB/T 30766-2014《茶叶分类》详情",
+        "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7E948D3A7E05397BE0A0AB82A",
+        "type": "standard"
+      },
+      {
+        "title": "国家标准全文公开系统 · GB/T 30357 系列检索列表",
+        "url": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2030357",
+        "type": "standard"
+      },
+      {
+        "title": "ISO 20716:2022 Oolong tea — Definition and basic requirements",
+        "url": "https://www.iso.org/standard/75418.html",
+        "type": "standard"
+      }
+    ]
+  }
+]

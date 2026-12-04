@@ -1,0 +1,3350 @@
+[
+  {
+    "id": "oolong",
+    "name": "乌龙茶（青茶）",
+    "aliases": [
+      "青茶",
+      "oolong tea"
+    ],
+    "category": "乌龙茶",
+    "subcategory": null,
+    "level": 0,
+    "parent_id": null,
+    "path": [
+      "乌龙茶"
+    ],
+    "region": null,
+    "mountain": [],
+    "aroma_type": null,
+    "roast_level": null,
+    "flavor_tags": [],
+    "aroma_tags": [],
+    "brew": null,
+    "notes": "【事实口径】国家标准定义：以特定茶树品种（Camellia sinensis）鲜叶为原料，经萎凋、做青、杀青、揉捻（包揉）、干燥等特定工艺制成的产品（GB/T 30766-2014、GB/T 30357.1-2013）。按产地通行分为四大产区族：闽南乌龙、闽北乌龙、广东乌龙、台湾乌龙（GB/T 30766-2014 划分为闽南、闽北、广东、台式（湾）及其他乌龙茶）。「半发酵」为教学与贸易通行说法，发酵程度介于绿茶（不发酵）与红茶（全发酵）之间；国标未给定量发酵度区间，ISO 20716:2022 按轻/中/高氧化分型。「青茶」是乌龙茶的等同通行别名，国标规范名称为「乌龙茶」。【工艺与香型边界】传统乌龙茶工艺不做窨制；窨制花茶在 GB/T 30766-2014 中归入再加工茶，ISO 20716:2022 明确不适用于窨香/调味茶。香气按来源分品种香、工艺香、地域香、外源香四层；根节点不指定单一香型。【主观描述边界】「岩韵」「丛韵」「观音韵」等属个人化审评感受，不是标准术语，不记入客观香型字段。",
+    "name_basis": "国家标准 GB/T 30357.1-2013《乌龙茶 第1部分：基本要求》、GB/T 30766-2014《茶叶分类》",
+    "fact_flags": {
+      "name": "standard",
+      "flavor": "n/a"
+    },
+    "sources": [
+      {
+        "title": "GB/T 30357.1-2013《乌龙茶 第1部分：基本要求》（海关总署标准镜像 PDF）",
+        "url": "http://kjs.customs.gov.cn/spj/fileDir/resource/cms/article/4576890/4646904/2022102809572888615.pdf",
+        "type": "standard"
+      },
+      {
+        "title": "全国标准信息公共服务平台 · GB/T 30766-2014《茶叶分类》详情",
+        "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7E948D3A7E05397BE0A0AB82A",
+        "type": "standard"
+      },
+      {
+        "title": "国家标准全文公开系统 · GB/T 30357 系列检索列表",
+        "url": "https://openstd.samr.gov.cn/bzgk/gb/std_list?p.p1=0&p.p90=circulation_date&p.p91=desc&p.p2=GB/T%2030357",
+        "type": "standard"
+      },
+      {
+        "title": "ISO 20716:2022 Oolong tea — Definition and basic requirements",
+        "url": "https://www.iso.org/standard/75418.html",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi",
+    "name": "武夷岩茶",
+    "aliases": [
+      "岩茶"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 1,
+    "parent_id": "oolong",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [
+      "三坑两涧"
+    ],
+    "aroma_type": null,
+    "roast_level": "中焙火",
+    "flavor_tags": [
+      "醇厚",
+      "岩韵"
+    ],
+    "aroma_tags": [
+      "花果香"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "地理标志产品，保护范围为福建省武夷山市现辖行政区域。传统山场分正岩、半岩、洲茶（外山不属保护范围）。按 GB/T 18745 产品分为大红袍、名丛、肉桂、水仙、奇种五类。产区内轻火至足火商品均有，主流集中在中轻火至中火；学术综述认为中火、中轻火为闽北乌龙茶最适焙火程度。",
+    "name_basis": "GB/T 18745-2006",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "GB/T 18745-2006《地理标志产品 武夷岩茶》标准详情页",
+        "url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=C5934A7695C7A0E1ED8B6803F814C6B0&refer=outter",
+        "type": "standard"
+      },
+      {
+        "title": "GB/T 18745 修订报批稿《地理标志产品质量要求 武夷岩茶》",
+        "url": "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202512/3fd8952bb0f84dbda3c524350f79e0b0.pdf?fileName=9.地理标志产品质量要求%20武夷岩茶（报批稿）",
+        "type": "standard"
+      },
+      {
+        "title": "南平市人民政府：武夷岩茶：山川秀气所钟 岩骨花香之胜",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-02-06/731780733.html",
+        "type": "official"
+      },
+      {
+        "title": "武夷山新闻网（闽北日报）：武夷岩茶的定义及产区划分",
+        "url": "http://www.wysxww.com/2021-02/26/content_1080776.htm",
+        "type": "official"
+      },
+      {
+        "title": "上观新闻：立冬安康，红袍茶暖（岩茶冲泡通行做法）",
+        "url": "https://www.shobserver.cn/sgh/detail?id=4089991",
+        "type": "official"
+      },
+      {
+        "title": "《闽北乌龙茶风味品质形成的影响因素研究进展》（茶叶学报，2025）",
+        "url": "http://cyxb.fjnyxb.cn/article/doi/10.20045/j.cnki.issn.2096-0220.2025.02.007",
+        "type": "academic"
+      },
+      {
+        "title": "南平市人民政府：浅谈岩茶炭焙的重要性",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-11-27/732732114.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.anxi",
+    "name": "安溪乌龙",
+    "aliases": [],
+    "category": "乌龙茶",
+    "subcategory": "安溪乌龙",
+    "level": 1,
+    "parent_id": "oolong",
+    "path": [
+      "乌龙茶",
+      "安溪乌龙"
+    ],
+    "region": "福建省-泉州市-安溪县",
+    "mountain": [
+      "西坪镇",
+      "感德镇",
+      "祥华乡",
+      "剑斗镇",
+      "虎邱镇",
+      "芦田镇"
+    ],
+    "aroma_type": null,
+    "roast_level": null,
+    "flavor_tags": [],
+    "aroma_tags": [],
+    "brew": null,
+    "notes": "闽南乌龙核心产区，地理标志产品安溪铁观音产地范围为福建省安溪县管辖行政区域。主产乡镇含剑斗、感德、桃舟、福田、祥华、龙涓、长坑、芦田、蓝田、西坪、大坪、虎邱等。邻近漳州华安、平和一带同类品种仅作对照，不单列条目。",
+    "name_basis": "产区官方名录（安溪县人民政府）；GB/T 19598-2025 产地范围",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "n/a"
+    },
+    "sources": [
+      {
+        "title": "安溪县人民政府·特产",
+        "url": "http://www.fjax.gov.cn/zjax/axgl/201707/t20170717_789798.htm",
+        "type": "official"
+      },
+      {
+        "title": "安溪县国民经济和社会发展第十三个五年规划（茶叶主产乡镇名单）",
+        "url": "http://www.fjax.gov.cn/zwgk/zfxxgkzl/zfxxgkml/ghjh/fzgh/201612/t20161208_810938.htm",
+        "type": "official"
+      },
+      {
+        "title": "GB/T 19598-2025 地理标志产品质量要求 安溪铁观音",
+        "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=7B5F15D64E84BFFD59AFF1EC1E0C4AFE",
+        "type": "geo"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong",
+    "name": "凤凰单丛（枞）茶",
+    "aliases": [
+      "凤凰单丛",
+      "单丛",
+      "单枞（别称/文献曾用名）"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 1,
+    "parent_id": "oolong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "凤凰山",
+      "乌岽山",
+      "凤西",
+      "凤溪",
+      "凤北",
+      "石古坪"
+    ],
+    "aroma_type": null,
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "回甘",
+      "山韵",
+      "蜜韵",
+      "耐冲泡"
+    ],
+    "aroma_tags": [
+      "天然花香",
+      "果香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "按 DB4451/T 4—2023 潮州工夫茶艺技术规程：泡茶器容量 90-150 mL（以 110 mL 为宜），前几道快出汤，后续逐道延长坐杯。"
+    },
+    "notes": "以凤凰水仙群体品种分离、育成的品系、品种（株系）为原料，按传统乌龙茶工艺加工，成品按各自独特自然花（果）香及丛韵、蜜韵命名。历史上 20 世纪 50 年代统购统销时期，凤凰毛茶按收购质量分为单丛、浪菜、水仙三个品级，属历史质量等级符号，不是现行独立商品品类。地理标志保护依据原国家质检总局 2010 年第 30 号公告；地方标准 DB4451/T 1—2021，国家标准 GB/T 30357.6—2017《乌龙茶 第6部分：单丛》。官方文件与国标用“丛”，“枞”为别称/曾用名。焙火以轻焙火至中轻焙火为主流取向，部分传统工艺或足火产品焙火偏高，具体批次差异见各子条目 notes。",
+    "name_basis": "地标号 DB4451/T 1—2021；国标号 GB/T 30357.6—2017",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "n/a"
+    },
+    "sources": [
+      {
+        "title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "GB/T 30357.6—2017 乌龙茶 第6部分：单丛",
+        "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C0D6AF30D4D2C7972955DFA2E07281CD",
+        "type": "standard"
+      },
+      {
+        "title": "南方+《什么是凤凰单丛？》",
+        "url": "https://static.nfapp.southcn.com/content/202305/17/c7690106.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan",
+    "name": "台湾乌龙",
+    "aliases": [],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 1,
+    "parent_id": "oolong",
+    "path": [
+      "乌龙茶",
+      "台湾乌龙"
+    ],
+    "region": "台湾",
+    "mountain": [
+      "鹿谷",
+      "名间",
+      "坪林",
+      "石碇",
+      "木栅",
+      "阿里山",
+      "梨山",
+      "杉林溪",
+      "瑞穗",
+      "龙潭"
+    ],
+    "aroma_type": null,
+    "roast_level": null,
+    "flavor_tags": [],
+    "aroma_tags": [],
+    "brew": null,
+    "notes": "本节点为台湾乌龙产区族，不是单一产地；region 填「台湾」，不套用大陆「省-市-县」三级行政区划写法。族内覆盖文山包种、冻顶乌龙、高山茶、东方美人、金萱、翠玉、四季春、木栅铁观音、红水乌龙、GABA佳叶龙茶；山场数组列出本族涉及的主要茶区，具体茶类的产地与微产区以各 level-2 条目为准。台湾不适用大陆国标，名称依据来自茶改场、农粮署、产区农会评鉴规范与地方名茶名录。",
+    "name_basis": "产区族名称；无大陆国标适用",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "n/a"
+    },
+    "sources": [
+      {
+        "title": "农业部农业易游网（农委会农业观光）《お茶の香りをたどる旅：台湾のお茶》",
+        "url": "https://ezgo.ardswc.gov.tw/ja/column/4879/",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.bantianyao",
+    "name": "半天妖",
+    "aliases": [
+      "半天鹞",
+      "半天腰",
+      "半天夭"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "半天妖"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [
+      "三花峰"
+    ],
+    "aroma_type": "蜜香型",
+    "roast_level": "中焙火",
+    "flavor_tags": [
+      "浓厚回甘",
+      "岩韵显"
+    ],
+    "aroma_tags": [
+      "蜜香",
+      "馥郁清幽"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "传统名丛；灌木型中叶类晚生种；原产三花峰第三峰绝顶崖上。原名半天鹞，后有半天妖、半天夭、半天腰等写法；20世纪70年代整治时凿刻“半天腰”三字标记，此后该名成俗。名丛看茶焙茶，轻火至足火批次均有，市场主流中火。",
+    "name_basis": "产区名丛资料（GB/T 18745 名丛类别）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "南平市人民政府：立地险峻的“半天腰”",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-12-26/308377396.html",
+        "type": "official"
+      },
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "南平市人民政府：武夷岩茶：山川秀气所钟 岩骨花香之胜",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-02-06/731780733.html",
+        "type": "official"
+      },
+      {
+        "title": "南平市人民政府：浅谈岩茶炭焙的重要性",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-11-27/732732114.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.baojiguan",
+    "name": "白鸡冠",
+    "aliases": [],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "白鸡冠"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [
+      "慧苑火焰峰下外鬼洞"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "中焙火",
+    "flavor_tags": [
+      "浓醇甘鲜",
+      "岩韵显"
+    ],
+    "aroma_tags": [
+      "品种特有香型"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "传统五大名丛之一；灌木型中叶类晚生种；芽叶淡绿微显黄色，为其外形识别点。另有隐屏峰蝙蝠洞、武夷宫白蛇洞齐名树之说，原产洞名记载不一 [待核实]。贮存后似橘皮香等说法为市场主观描述 [待核实]。名丛看茶焙茶，轻火至足火批次均有，市场主流中火。",
+    "name_basis": "产区名丛资料（GB/T 18745 名丛类别）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "GB/T 18745 修订报批稿《地理标志产品质量要求 武夷岩茶》",
+        "url": "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202512/3fd8952bb0f84dbda3c524350f79e0b0.pdf?fileName=9.地理标志产品质量要求%20武夷岩茶（报批稿）",
+        "type": "standard"
+      },
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "南平市人民政府：浅谈岩茶炭焙的重要性",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-11-27/732732114.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.beidou",
+    "name": "北斗",
+    "aliases": [
+      "北斗一号"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "北斗"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [
+      "北斗峰"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "中焙火",
+    "flavor_tags": [
+      "浓厚回甘",
+      "岩韵显"
+    ],
+    "aroma_tags": [
+      "香气浓郁鲜爽"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "灌木型中叶类中生种；原产北斗峰，曾名北斗一号。与大红袍母株后代（奇丹）的谱系关系，茶史资料记载不一；市场上“北斗一号大红袍”称呼混杂 [待核实]。名丛看茶焙茶，轻火至足火批次均有，市场主流中火。",
+    "name_basis": "产区名丛资料",
+    "fact_flags": {
+      "name": "folk",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "新华网地方频道转载：茶界拱璧“北斗一号大红龙袍”",
+        "url": "https://h.xinhuaxmt.com/vh512/share/10424062?channel=weixin",
+        "type": "official"
+      },
+      {
+        "title": "南平市人民政府：浅谈岩茶炭焙的重要性",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-11-27/732732114.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.dahongpao",
+    "name": "大红袍",
+    "aliases": [
+      "纯种大红袍",
+      "拼配大红袍",
+      "商品大红袍"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "大红袍"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [
+      "九龙窠"
+    ],
+    "aroma_type": "兰花香型",
+    "roast_level": "中足焙火",
+    "flavor_tags": [
+      "醇厚",
+      "回甘"
+    ],
+    "aroma_tags": [
+      "兰花香",
+      "花香馥郁"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "标准定义为用多个无性繁殖的武夷岩茶品种半成品原料，经拼配匀堆等精制工艺加工而成。九龙窠母树6株已受保护不可采摘；市场上的商品大红袍为拼配产品，纯种大红袍指母树无性后代。另有以大红袍母株后代选育的单株（如奇丹、北斗），谱系归属存在不同记载。市售有轻火清香型与足火传统型批次，主流中火至中足火。",
+    "name_basis": "GB/T 18745-2006（大红袍术语与产品分类）",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "GB/T 18745 修订报批稿《地理标志产品质量要求 武夷岩茶》",
+        "url": "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202512/3fd8952bb0f84dbda3c524350f79e0b0.pdf?fileName=9.地理标志产品质量要求%20武夷岩茶（报批稿）",
+        "type": "standard"
+      },
+      {
+        "title": "南平市人民政府：武夷岩茶：山川秀气所钟 岩骨花香之胜",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-02-06/731780733.html",
+        "type": "official"
+      },
+      {
+        "title": "东南网：福茶·茶韵｜武夷岩茶：山川秀气所钟 岩骨花香之胜",
+        "url": "http://fjnews.fjsen.com/wap/2025-01/16/content_31824869.htm",
+        "type": "official"
+      },
+      {
+        "title": "南平市人民政府：浅谈岩茶炭焙的重要性",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-11-27/732732114.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.foshou",
+    "name": "佛手",
+    "aliases": [
+      "香橼种",
+      "雪梨"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "佛手"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [],
+    "aroma_type": "果香型",
+    "roast_level": "中焙火",
+    "flavor_tags": [
+      "醇厚回甘"
+    ],
+    "aroma_tags": [
+      "香橼香",
+      "雪梨香"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "佛手品种原产安溪/永春一带（闽南），武夷山为引种栽培。GB/T 30357.7-2017 适用于以佛手品种叶子、驻芽和嫩梢为原料制成的乌龙茶。佛手分红芽佛手、绿芽佛手，永春主栽红芽佛手。佛手按 GB/T 30357.7 分清香型/浓香型；岩茶制法主流中火。",
+    "name_basis": "GB/T 30357.7-2017",
+    "fact_flags": {
+      "name": "standard",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "GB/T 30357.7-2017《乌龙茶 第7部分：佛手》标准详情页",
+        "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=1705BC4F5A01FABE554A5D368E8483BB",
+        "type": "standard"
+      },
+      {
+        "title": "永春县人民政府：永春概况·永春佛手茶",
+        "url": "https://www.fjyc.gov.cn/zjyc/ycgk/",
+        "type": "official"
+      },
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.huangguanyin",
+    "name": "黄观音",
+    "aliases": [
+      "选育号105",
+      "茗科2号"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "黄观音"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [],
+    "aroma_type": "兰花香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇厚甘爽"
+    ],
+    "aroma_tags": [
+      "馥郁芬芳",
+      "通天香"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "福建省农科院茶叶研究所1977—1997年以铁观音为母本、黄棪为父本杂交育成；1998年闽审茶1998002，2002年国审茶2002015；小乔木型中叶类早生种。注意：茗科1号又名金观音（国审茶2002017），与黄观音为不同品种，勿混。市场描述兼有栀子花香与清幽兰花香，并趋向父本黄棪的高香（透天香），香型随批次与火功变化；高香品种偏中轻火。",
+    "name_basis": "国家品种审定（国审茶2002015）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "福建省农业科学院茶叶研究所：育成的茶树良种简介",
+        "url": "https://www.faas.cn/cms/html/cyyjs/2018-07-05/1200727947.html",
+        "type": "official"
+      },
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "《闽北乌龙茶风味品质形成的影响因素研究进展》（茶叶学报，2025）",
+        "url": "http://cyxb.fjnyxb.cn/article/doi/10.20045/j.cnki.issn.2096-0220.2025.02.007",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.huangmeigui",
+    "name": "黄玫瑰",
+    "aliases": [
+      "选育号506"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "黄玫瑰"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [],
+    "aroma_type": "品种香",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇厚甘爽"
+    ],
+    "aroma_tags": [
+      "馥郁芬芳",
+      "香高锐"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "福建省农科院茶叶研究所1986—2003年以黄观音为母本、黄棪为父本杂交育成；2005年2月通过福建省品种审定（闽审茶2005002）；小乔木型中叶类早生种，武夷山有栽培。市场描述为清幽玫瑰冷香、高锐花香；玫瑰香无对应枚举，归品种特征香。高香品种偏中轻火。",
+    "name_basis": "福建省品种审定（闽审茶2005002）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "福建省农业科学院茶叶研究所：育成的茶树良种简介",
+        "url": "https://www.faas.cn/cms/html/cyyjs/2018-07-05/1200727947.html",
+        "type": "official"
+      },
+      {
+        "title": "《闽北乌龙茶风味品质形成的影响因素研究进展》（茶叶学报，2025）",
+        "url": "http://cyxb.fjnyxb.cn/article/doi/10.20045/j.cnki.issn.2096-0220.2025.02.007",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.jinmudan",
+    "name": "金牡丹",
+    "aliases": [
+      "选育号220"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "金牡丹"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [],
+    "aroma_type": "兰花香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇厚回甘"
+    ],
+    "aroma_tags": [
+      "综合花香",
+      "馥郁幽长"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "福建省农科院茶叶研究所1978—2002年以铁观音为母本、黄棪为父本杂交育成；2003年1月通过福建省品种审定（闽审茶2003002）；灌木型中叶类早生种，武夷山有栽培。综合花香（栀兰香为主），趋向双亲花香；高香选育品种偏中轻火以保留花香，足火批次少见。",
+    "name_basis": "福建省品种审定（闽审茶2003002）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "福建省农业科学院茶叶研究所：育成的茶树良种简介",
+        "url": "https://www.faas.cn/cms/html/cyyjs/2018-07-05/1200727947.html",
+        "type": "official"
+      },
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "《闽北乌龙茶风味品质形成的影响因素研究进展》（茶叶学报，2025）",
+        "url": "http://cyxb.fjnyxb.cn/article/doi/10.20045/j.cnki.issn.2096-0220.2025.02.007",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.qilan",
+    "name": "奇兰",
+    "aliases": [
+      "白奇兰",
+      "竹叶奇兰"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "奇兰"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [],
+    "aroma_type": "兰花香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "清醇甘鲜"
+    ],
+    "aroma_tags": [
+      "奇兰类品种特征香"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "福建省地方品种，原产安溪县西坪镇尧阳一带，武夷山为引种栽培；奇兰为系列品种。注意 GB/T 30357.9-2020《乌龙茶 第9部分：白芽奇兰》对应的是平和白芽奇兰，与武夷引种奇兰不是同一产品标准。引入武夷山的年代 [待核实]。引种高香品种，偏中轻火；亦有中火批次。",
+    "name_basis": "福建省地方品种资料",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "GB/T 30357《乌龙茶》系列标准检索列表（第9部分：白芽奇兰）",
+        "url": "https://openstd.samr.gov.cn/bzgk/std/std_list?p.p1=0&p.p2=GB%2FT%2030357&p.p90=circulation_date&p.p91=desc",
+        "type": "standard"
+      },
+      {
+        "title": "《闽北乌龙茶风味品质形成的影响因素研究进展》（茶叶学报，2025）",
+        "url": "http://cyxb.fjnyxb.cn/article/doi/10.20045/j.cnki.issn.2096-0220.2025.02.007",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.queshe",
+    "name": "雀舌",
+    "aliases": [
+      "不知春"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "雀舌"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [
+      "九龙窠"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "中焙火",
+    "flavor_tags": [
+      "醇厚甘爽",
+      "岩韵显"
+    ],
+    "aroma_tags": [
+      "馥郁芬芳幽长"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "小叶类特晚生种；资料记原产九龙窠，20世纪80年代初从大红袍第一丛母株有性后代选育。选育后代归属细节与“不知春”别称的出处 [待核实]。名丛看茶焙茶，轻火至足火批次均有，市场主流中火。",
+    "name_basis": "产区名丛资料",
+    "fact_flags": {
+      "name": "folk",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "南平市人民政府：浅谈岩茶炭焙的重要性",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-11-27/732732114.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.rougui",
+    "name": "肉桂",
+    "aliases": [
+      "玉桂",
+      "牛肉",
+      "马肉"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "肉桂"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [
+      "慧苑坑"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "中足焙火",
+    "flavor_tags": [
+      "醇厚甘爽",
+      "岩韵显"
+    ],
+    "aroma_tags": [
+      "桂皮香",
+      "乳香",
+      "蜜桃香"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "灌木型中叶类晚生种，原产慧苑坑；1985年经福建省农作物品种审定委员会认定为省级良种。国标感官条文：香气浓郁持久，似有乳香或蜜桃香或桂皮香。地方资料记春茶前期奶油香、中期花果香、后期桂皮香的采收期差异。“牛肉”为牛栏坑肉桂、“马肉”为马头岩肉桂的民间山场俗名，非标准产品名。肉桂内质丰厚，足火批次多见；亦有轻火清香型；学术资料中中火肉桂茶汤偏红。",
+    "name_basis": "GB/T 30357.5-2015；GB/T 18745-2006",
+    "fact_flags": {
+      "name": "standard",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "GB/T 30357.5-2015《乌龙茶 第5部分：肉桂》标准详情页",
+        "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=920F228EC1B1C17D1B02F99E2C908D91",
+        "type": "standard"
+      },
+      {
+        "title": "GB/T 18745 修订报批稿《地理标志产品质量要求 武夷岩茶》",
+        "url": "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202512/3fd8952bb0f84dbda3c524350f79e0b0.pdf?fileName=9.地理标志产品质量要求%20武夷岩茶（报批稿）",
+        "type": "standard"
+      },
+      {
+        "title": "东南网：福茶·茶韵｜武夷岩茶：山川秀气所钟 岩骨花香之胜",
+        "url": "http://fjnews.fjsen.com/wap/2025-01/16/content_31824869.htm",
+        "type": "official"
+      },
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "《闽北乌龙茶风味品质形成的影响因素研究进展》（茶叶学报，2025）",
+        "url": "http://cyxb.fjnyxb.cn/article/doi/10.20045/j.cnki.issn.2096-0220.2025.02.007",
+        "type": "academic"
+      },
+      {
+        "title": "南平市人民政府：浅谈岩茶炭焙的重要性",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-11-27/732732114.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.shuijinguai",
+    "name": "水金龟",
+    "aliases": [],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "水金龟"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [
+      "牛栏坑杜葛寨峰"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "中焙火",
+    "flavor_tags": [
+      "浓醇甘鲜",
+      "润滑爽口",
+      "岩韵显"
+    ],
+    "aroma_tags": [
+      "腊梅花香",
+      "香清高爽"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "传统四大名丛之一；灌木型中叶类晚生种；原产牛栏坑杜葛寨峰下半崖；清末因天心庙与兰谷岩产权诉讼而闻名。地方供销资料记香气幽长清远似梅花香，滋味甘醇浓厚。腊梅花香不在标准香型枚举内，归为品种特征香。名丛看茶焙茶，轻火至足火批次均有，市场主流中火。",
+    "name_basis": "产区名丛资料（GB/T 18745 名丛类别）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "南平市供销社：水金龟（武夷绿色农产品）",
+        "url": "https://gxs.np.gov.cn/cms/html/npsgxs/2020-02-03/621459424.html",
+        "type": "official"
+      },
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "南平市人民政府：武夷岩茶：山川秀气所钟 岩骨花香之胜",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-02-06/731780733.html",
+        "type": "official"
+      },
+      {
+        "title": "南平市人民政府：浅谈岩茶炭焙的重要性",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-11-27/732732114.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.shuixian",
+    "name": "水仙",
+    "aliases": [
+      "福建水仙",
+      "武夷水仙"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "水仙"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [],
+    "aroma_type": "兰花香型",
+    "roast_level": "中足焙火",
+    "flavor_tags": [
+      "醇厚",
+      "汤感柔滑"
+    ],
+    "aroma_tags": [
+      "兰花香",
+      "花香幽雅"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "小乔木型大叶类晚生种，三倍体；原产建阳大湖村一带，清末移植武夷山；1985年经全国农作物品种审定委员会认定为国家品种。国标感官：香气浓郁鲜锐、特征明显，叶底肥厚。树龄较高的水仙另见“老丛水仙”节点。水仙醇厚，传统炭焙偏足火；也有中轻火清香批次。",
+    "name_basis": "GB/T 30357.4-2015；GB/T 18745-2006",
+    "fact_flags": {
+      "name": "standard",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "GB/T 30357.4-2015《乌龙茶 第4部分：水仙》标准详情页",
+        "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C291A14DC35F8AF4F17428B45033B096",
+        "type": "standard"
+      },
+      {
+        "title": "GB/T 18745 修订报批稿《地理标志产品质量要求 武夷岩茶》",
+        "url": "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202512/3fd8952bb0f84dbda3c524350f79e0b0.pdf?fileName=9.地理标志产品质量要求%20武夷岩茶（报批稿）",
+        "type": "standard"
+      },
+      {
+        "title": "南平市人民政府：武夷岩茶：山川秀气所钟 岩骨花香之胜",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-02-06/731780733.html",
+        "type": "official"
+      },
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "《闽北乌龙茶风味品质形成的影响因素研究进展》（茶叶学报，2025）",
+        "url": "http://cyxb.fjnyxb.cn/article/doi/10.20045/j.cnki.issn.2096-0220.2025.02.007",
+        "type": "academic"
+      },
+      {
+        "title": "南平市人民政府：浅谈岩茶炭焙的重要性",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-11-27/732732114.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.tieluohan",
+    "name": "铁罗汉",
+    "aliases": [],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 2,
+    "parent_id": "oolong.wuyi",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "铁罗汉"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [
+      "内鬼洞"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "中焙火",
+    "flavor_tags": [
+      "醇厚甘鲜",
+      "岩韵显"
+    ],
+    "aroma_tags": [
+      "花香",
+      "香气浓郁幽长"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "传统五大名丛之一；灌木型中叶类中生种；资料记原产内鬼洞，竹窠有齐名之树；相传宋代已有，为最早的武夷名丛之一。药香、当归香等说法属市场主观描述。原产洞名各资料记载存在差异 [待核实]。名丛看茶焙茶，轻火至足火批次均有，市场主流中火。",
+    "name_basis": "产区名丛资料（GB/T 18745 名丛类别）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "GB/T 18745 修订报批稿《地理标志产品质量要求 武夷岩茶》",
+        "url": "https://www.samr.gov.cn/cms_files/filemanager/1647978232/attach/202512/3fd8952bb0f84dbda3c524350f79e0b0.pdf?fileName=9.地理标志产品质量要求%20武夷岩茶（报批稿）",
+        "type": "standard"
+      },
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "东南网：福茶·茶韵｜武夷岩茶：山川秀气所钟 岩骨花香之胜",
+        "url": "http://fjnews.fjsen.com/wap/2025-01/16/content_31824869.htm",
+        "type": "official"
+      },
+      {
+        "title": "南平市人民政府：浅谈岩茶炭焙的重要性",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-11-27/732732114.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.anxi.benshan",
+    "name": "本山",
+    "aliases": [
+      "小观音"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "安溪乌龙",
+    "level": 2,
+    "parent_id": "oolong.anxi",
+    "path": [
+      "乌龙茶",
+      "安溪乌龙",
+      "本山"
+    ],
+    "region": "福建省-泉州市-安溪县",
+    "mountain": [
+      "西坪镇"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "随工艺而定",
+    "flavor_tags": [
+      "醇厚鲜爽",
+      "回甘"
+    ],
+    "aroma_tags": [
+      "高长",
+      "似铁观音香气"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "未见专门冲泡标准，沸水、盖碗为通行建议 [待核实]。"
+    },
+    "notes": "原产安溪西坪镇，与铁观音为“近亲”，长势与适应性较铁观音强；主产西坪、虎邱、蓬莱、尚卿、长坑、芦田等乡镇。“小观音”为民间誉称；“香似铁观音而较清淡”一类比较性说法属感官比较，不作为品质等级结论。",
+    "name_basis": "产区官方资料（安溪县人民政府）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "subjective"
+    },
+    "sources": [
+      {
+        "title": "安溪县人民政府·特产",
+        "url": "http://www.fjax.gov.cn/zjax/axgl/201707/t20170717_789798.htm",
+        "type": "official"
+      },
+      {
+        "title": "中国茶叶流通协会·安溪六大当家茶叶品种毛茶品质特征",
+        "url": "https://www.ctma.com.cn/hangyeyaowen/13558.html",
+        "type": "official"
+      },
+      {
+        "title": "人民政协网·安溪：一茶独秀到多茶齐放",
+        "url": "https://www.rmzxb.com.cn/c/2017-04-14/1480505.shtml",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.anxi.dayewulong",
+    "name": "大叶乌龙",
+    "aliases": [],
+    "category": "乌龙茶",
+    "subcategory": "安溪乌龙",
+    "level": 2,
+    "parent_id": "oolong.anxi",
+    "path": [
+      "乌龙茶",
+      "安溪乌龙",
+      "大叶乌龙"
+    ],
+    "region": "福建省-泉州市-安溪县",
+    "mountain": [
+      "长坑珊屏"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "随工艺而定",
+    "flavor_tags": [
+      "浓厚略甘鲜"
+    ],
+    "aroma_tags": [
+      "浓长"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "未见专门冲泡标准，沸水、盖碗为通行建议 [待核实]。"
+    },
+    "notes": "原产安溪长坑珊屏（长坑今属长卿镇一带）。注意“大叶乌龙”是品种名，不等同于作为茶类大类的“乌龙”。香气滋味描述为行业感官概括。",
+    "name_basis": "产区官方资料（安溪县人民政府）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "subjective"
+    },
+    "sources": [
+      {
+        "title": "安溪县人民政府·特产",
+        "url": "http://www.fjax.gov.cn/zjax/axgl/201707/t20170717_789798.htm",
+        "type": "official"
+      },
+      {
+        "title": "中国茶叶流通协会·安溪六大当家茶叶品种毛茶品质特征",
+        "url": "https://www.ctma.com.cn/hangyeyaowen/13558.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.anxi.huangjingui",
+    "name": "黄金桂",
+    "aliases": [
+      "黄旦",
+      "黄棪",
+      "黄金贵",
+      "透天香"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "安溪乌龙",
+    "level": 2,
+    "parent_id": "oolong.anxi",
+    "path": [
+      "乌龙茶",
+      "安溪乌龙",
+      "黄金桂"
+    ],
+    "region": "福建省-泉州市-安溪县",
+    "mountain": [
+      "虎邱镇美庄村（罗岩灶坑）"
+    ],
+    "aroma_type": "桂花香型",
+    "roast_level": "随工艺而定",
+    "flavor_tags": [
+      "香奇味鲜"
+    ],
+    "aroma_tags": [
+      "桂花香味",
+      "高香"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "未见专门冲泡标准，沸水、盖碗为通行建议 [待核实]。"
+    },
+    "notes": "黄旦（黄棪）为茶树品种名，黄金桂为茶叶商品名；GB/T 30357.3-2015 定义为以黄旦品种叶、驻芽、嫩梢为原料制成的乌龙茶。“透天香”是产区对其高香特征的俗称，非标准香型名称。行业概括其“一早二奇”：萌芽、采制、上市早（春茶一般 4 月中旬采制，比一般品种早 10 余天，比铁观音早近 20 天）；外形黄、匀、细，内质香、奇、鲜。",
+    "name_basis": "GB/T 30357.3-2015；产区官方资料（安溪县人民政府）",
+    "fact_flags": {
+      "name": "standard",
+      "flavor": "subjective"
+    },
+    "sources": [
+      {
+        "title": "GB/T 30357.3-2015 乌龙茶 第3部分：黄金桂",
+        "url": "https://www.spc.org.cn/online/3de0f481c6fb4c67ad6299b2e181deef.html",
+        "type": "standard"
+      },
+      {
+        "title": "安溪县人民政府·安溪黄旦",
+        "url": "http://www.fjax.gov.cn/zjax/zty/201703/t20170329_795734.htm",
+        "type": "official"
+      },
+      {
+        "title": "安溪县人民政府·虎邱镇（黄金桂由来、透天香、一早二奇）",
+        "url": "http://www.fjax.gov.cn/zjax/gxzgl/201704/t20170414_790865.htm",
+        "type": "official"
+      },
+      {
+        "title": "中国茶叶流通协会·早春乌龙茶上市 铁观音将进入采制期",
+        "url": "https://www.ctma.com.cn/all/48519.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.anxi.maoxie",
+    "name": "毛蟹",
+    "aliases": [
+      "茗花"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "安溪乌龙",
+    "level": 2,
+    "parent_id": "oolong.anxi",
+    "path": [
+      "乌龙茶",
+      "安溪乌龙",
+      "毛蟹"
+    ],
+    "region": "福建省-泉州市-安溪县",
+    "mountain": [
+      "大坪乡"
+    ],
+    "aroma_type": "茉莉香型",
+    "roast_level": "随工艺而定",
+    "flavor_tags": [
+      "清纯略厚"
+    ],
+    "aroma_tags": [
+      "清高",
+      "茉莉花香"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "未见专门冲泡标准，沸水、盖碗为通行建议 [待核实]。"
+    },
+    "notes": "原产安溪大坪乡（福美大丘仑），无性系灌木型中叶类中芽种，芽梢与叶背密生白色茸毛。茉莉花香为行业感官概括。",
+    "name_basis": "产区官方资料（安溪县人民政府）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "subjective"
+    },
+    "sources": [
+      {
+        "title": "安溪县人民政府·特产",
+        "url": "http://www.fjax.gov.cn/zjax/axgl/201707/t20170717_789798.htm",
+        "type": "official"
+      },
+      {
+        "title": "安溪县人民政府·安溪毛蟹",
+        "url": "https://www.fjax.gov.cn/zjax/zty/201705/t20170529_795745.htm",
+        "type": "official"
+      },
+      {
+        "title": "中国茶叶流通协会·安溪六大当家茶叶品种毛茶品质特征",
+        "url": "https://www.ctma.com.cn/hangyeyaowen/13558.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.anxi.meizhan",
+    "name": "梅占",
+    "aliases": [
+      "大叶梅占",
+      "高脚乌龙"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "安溪乌龙",
+    "level": 2,
+    "parent_id": "oolong.anxi",
+    "path": [
+      "乌龙茶",
+      "安溪乌龙",
+      "梅占"
+    ],
+    "region": "福建省-泉州市-安溪县",
+    "mountain": [
+      "芦田镇三洋村银瓶山"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "随工艺而定",
+    "flavor_tags": [
+      "浓厚"
+    ],
+    "aroma_tags": [
+      "粗浓"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "未见专门冲泡标准，沸水、盖碗为通行建议 [待核实]。"
+    },
+    "notes": "梅占既是茶树品种名也是商品名，原产安溪芦田，无性系小乔木型大叶类中芽种；适应性广、产量较高，在不同产地可适制多种茶类。香气滋味描述为行业感官概括。",
+    "name_basis": "产区官方资料（安溪县人民政府）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "subjective"
+    },
+    "sources": [
+      {
+        "title": "安溪县人民政府·特产",
+        "url": "http://www.fjax.gov.cn/zjax/axgl/201707/t20170717_789798.htm",
+        "type": "official"
+      },
+      {
+        "title": "安溪县人民政府·安溪梅占",
+        "url": "http://www.fjax.gov.cn/zjax/zty/201705/t20170519_795742.htm",
+        "type": "official"
+      },
+      {
+        "title": "中国茶叶流通协会·安溪六大当家茶叶品种毛茶品质特征",
+        "url": "https://www.ctma.com.cn/hangyeyaowen/13558.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.anxi.qilan",
+    "name": "奇兰",
+    "aliases": [
+      "慢奇兰",
+      "金面奇兰",
+      "竹叶奇兰"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "安溪乌龙",
+    "level": 2,
+    "parent_id": "oolong.anxi",
+    "path": [
+      "乌龙茶",
+      "安溪乌龙",
+      "奇兰"
+    ],
+    "region": "福建省-泉州市-安溪县",
+    "mountain": [
+      "西坪镇"
+    ],
+    "aroma_type": "兰花香型",
+    "roast_level": "随工艺而定",
+    "flavor_tags": [
+      "清纯甘鲜"
+    ],
+    "aroma_tags": [
+      "清高",
+      "兰花香"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "未见专门冲泡标准，沸水、盖碗为通行建议 [待核实]。"
+    },
+    "notes": "安溪奇兰为本地奇兰类品种群的统称，原产安溪西坪一带，西坪龙地有奇兰种植。需与漳州平和白芽奇兰（GB/T 30357.9-2020《乌龙茶 第9部分：白芽奇兰》）区分，二者不是同一品种体系；平和白芽奇兰仅作对照提及。安溪奇兰无单独国家标准产品条目。",
+    "name_basis": "产区官方资料；民间品种群俗称",
+    "fact_flags": {
+      "name": "folk",
+      "flavor": "subjective"
+    },
+    "sources": [
+      {
+        "title": "人民政协网·安溪：一茶独秀到多茶齐放",
+        "url": "https://www.rmzxb.com.cn/c/2017-04-14/1480505.shtml",
+        "type": "official"
+      },
+      {
+        "title": "福建省人民政府·一叶茶的提质升级之路（西坪龙地奇兰）",
+        "url": "https://www.fujian.gov.cn/zwgk/ztzl/sxzygwzxsgzx/sdjj/szjj/202605/t20260520_7149817.htm",
+        "type": "official"
+      },
+      {
+        "title": "GB/T 30357.9-2020 乌龙茶 第9部分：白芽奇兰（对照品种）",
+        "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=B691BB77871AD126E05397BE0A0AF3B3",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.anxi.tieguanyin",
+    "name": "铁观音",
+    "aliases": [
+      "红心观音",
+      "红样观音",
+      "魏荫种"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "安溪乌龙",
+    "level": 2,
+    "parent_id": "oolong.anxi",
+    "path": [
+      "乌龙茶",
+      "安溪乌龙",
+      "铁观音"
+    ],
+    "region": "福建省-泉州市-安溪县",
+    "mountain": [
+      "西坪镇（发源地）",
+      "感德镇",
+      "祥华乡",
+      "剑斗镇"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "随工艺而定",
+    "flavor_tags": [
+      "醇厚甘爽",
+      "回甘"
+    ],
+    "aroma_tags": [
+      "兰花香",
+      "馥郁持久"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗",
+        "紫砂壶"
+      ],
+      "ratio": "1:15",
+      "notes": "按 DB35/T 1623-2016，冲泡水温以 100℃ 为宜，器具为盖碗或茶壶、紫砂壶；110 mL 容器投茶约 7～8 g。"
+    },
+    "notes": "“铁观音”既是茶树品种名（Camellia sinensis cv. Tieguanyin，品种登记编号 GS13007-1985），也是茶叶商品名：国标定义为以铁观音品种叶、驻芽、嫩梢为原料，经萎凋、做青、杀青、揉捻（包揉）、烘干等工艺制成的乌龙茶产品。“音韵（观音韵）”在 GB/T 19598-2025 中定义为铁观音特有的品种香、地域香、工艺香和滋味的综合体现；该概念被标准收录为术语，但品饮层面仍属感官综合评价，非可量化理化指标。本条目为品种母条目，下钻清香型、浓香型、陈香型三种商品形态。",
+    "name_basis": "GB/T 30357.2-2013；GB/T 19598-2025",
+    "fact_flags": {
+      "name": "standard",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "GB/T 30357.2-2013 乌龙茶 第2部分：铁观音",
+        "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=71F772D7EFEDD3A7E05397BE0A0AB82A",
+        "type": "standard"
+      },
+      {
+        "title": "GB/T 19598-2025 地理标志产品质量要求 安溪铁观音（全文 PDF）",
+        "url": "https://www.co-tea.com/mtsc/uploads/About/202603101117556790be8.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "安溪县人民政府·西坪镇（铁观音发源地）",
+        "url": "http://www.fjax.gov.cn/zjax/gxzgl/201704/t20170425_790869.htm",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.baiye",
+    "name": "白叶",
+    "aliases": [
+      "白叶单丛",
+      "岭头白叶"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "白叶"
+    ],
+    "region": "广东省-潮州市-饶平县",
+    "mountain": [
+      "岭头"
+    ],
+    "aroma_type": "蜜香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "清醇",
+      "蜜兰香味浓厚",
+      "耐冲泡"
+    ],
+    "aroma_tags": [
+      "蜜兰香",
+      "花香清高"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "叶色/品种名，不是独立香型，香型归属蜜兰香（白叶蜜兰）。母树源自凤凰水仙品种群体，饶平岭头茶农选育为岭头单丛（白叶单丛），20 世纪 70 年代末 80 年代初引回凤凰茶区大面积种植，曾为凤凰茶区主栽品种。原产地关联饶平岭头，在本分片中作对照条目；引种栽培后亦见于潮安凤凰茶区。注意与乌岽李仔坪“大白叶”等黄枝香株系区分。香气、滋味为产区通行感官描述。",
+    "name_basis": "产区官方名录 T/CZTTBZ 001—2021 附录；民间叶色命名",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      },
+      {
+        "title": "澎湃新闻·政务号 茶科普：蜜兰香（白叶蜜兰）",
+        "url": "https://m.thepaper.cn/newsDetail_forward_16053487",
+        "type": "official"
+      },
+      {
+        "title": "饶平县人民政府《广东饶平单丛茶文化系统保护与发展规划（2023—2035 年）》",
+        "url": "https://www.raoping.gov.cn/attachment/0/532/532587/3853912.pdf",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.baxian",
+    "name": "八仙",
+    "aliases": [
+      "八大仙",
+      "八仙过海",
+      "接种"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "八仙"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "乌岽李仔坪村"
+    ],
+    "aroma_type": "芝兰香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "甘醇爽口",
+      "带微甜",
+      "耐冲泡"
+    ],
+    "aroma_tags": [
+      "芝兰花香",
+      "高锐浓郁"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "名丛株系（文化特色命名），非独立香型，香型归属芝兰香。母树原称大乌叶；1898 年乌岽李仔坪村茶农从母树剪枝压植培育，只成活八株，八株分植各地、树形各异而品质优良，如八仙过海各显神通，1958 年命名“八仙过海”。附录档案：乌岽李仔坪村，海拔约 1050 米，无性植株约 108 年；母树已枯死，现存为无性繁育植株。香气、滋味为产区通行感官描述。",
+    "name_basis": "产区官方名录 T/CZTTBZ 001—2021 附录；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      },
+      {
+        "title": "T/CZTTBZ 002—2021 凤凰单丛（枞）茶命名规则",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528564/3842480.pdf",
+        "type": "standard"
+      },
+      {
+        "title": "澎湃新闻·政务号 茶科普：芝兰香（八仙）",
+        "url": "https://m.thepaper.cn/newsDetail_forward_16365368",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.dawuye",
+    "name": "大乌叶",
+    "aliases": [
+      "乌叶大丛"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "大乌叶"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "凤溪大路顶村"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "浓醇鲜爽",
+      "润喉回甘"
+    ],
+    "aroma_tags": [
+      "天然兰花香",
+      "香气清雅"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "叶色/形态命名的株系，不是独立香型：因叶色深绿（茶农称深绿为“乌”）、叶幅大得名。香型归属存在资料冲突：T/CZTTBZ 001—2021 附录将“大乌叶”列在杏仁香型条目下（凤溪大路顶村，海拔约 670 米，无性植株）；百科类资料称其为黄枝（栀）香型。本条目按株系名处理，争议在此记录，不单列香型节点。香气、滋味为产区通行感官描述。",
+    "name_basis": "产区官方名录 T/CZTTBZ 001—2021 附录；民间叶色命名",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "subjective"
+    },
+    "sources": [
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      },
+      {
+        "title": "抖音百科·大乌叶单枞",
+        "url": "https://m.baike.com/wiki/%E5%A4%A7%E4%B9%8C%E5%8F%B6%E5%8D%95%E6%9E%9E/7052278",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.guihuaxiang",
+    "name": "桂花香",
+    "aliases": [
+      "桂花"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "桂花香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "凤溪",
+      "乌岽",
+      "凤北",
+      "凤西"
+    ],
+    "aroma_type": "桂花香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇和",
+      "桂花香显"
+    ],
+    "aroma_tags": [
+      "桂花香气"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似桂花。代表株系：群体单丛（桂花香）、乌岽桂花、官头輋桂花香、白桂花。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.huangzhixiang",
+    "name": "黄栀香",
+    "aliases": [
+      "黄枝香"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "黄栀香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "乌岽",
+      "凤西",
+      "凤溪",
+      "凤北"
+    ],
+    "aroma_type": "栀子香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇厚爽口",
+      "花香明显",
+      "有韵味"
+    ],
+    "aroma_tags": [
+      "黄栀花香",
+      "栀子花香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出，避免闷出苦涩。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似黄栀（栀）子花香。代表株系：乌岽宋茶（东方红、团树叶）、大庵宋种、涂童黄枝香、杨梅叶黄枝香等，详见 T/CZTTBZ 001—2021 附录。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.jianghuaxiang",
+    "name": "姜花香",
+    "aliases": [
+      "姜母香",
+      "通天香"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "姜花香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "凤西",
+      "凤北"
+    ],
+    "aroma_type": "果香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "甜爽",
+      "微姜辣味",
+      "韵味独特"
+    ],
+    "aroma_tags": [
+      "姜花香",
+      "微辛香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似姜花，清高浓郁，滋味甜爽中带轻微姜辣味。“通天香”在附录中既是姜花香的别称，也单独列为凤西大庵村一株系名（海拔约 1150 米，300 多年），使用时需区分。姜花辛香按果香型归类并在此说明。代表株系：姜花香（凤西中坪）、通天香（凤西大庵）、姜母香（凤北官头輋）。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.milanxiang",
+    "name": "蜜兰香",
+    "aliases": [
+      "蜜兰"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "蜜兰香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "乌岽",
+      "凤西"
+    ],
+    "aroma_type": "蜜香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇厚鲜爽",
+      "回甘较强",
+      "蜜韵明显"
+    ],
+    "aroma_tags": [
+      "兰花香",
+      "蜜香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，兰花香中带浓厚蜜香。代表株系：蜜兰香老丛无性株系（母树 1978 年枯死，树龄约 150 年）、狮头蜜香、白叶蜜兰（白叶单丛）。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      },
+      {
+        "title": "澎湃新闻·政务号 茶科普：蜜兰香",
+        "url": "https://m.thepaper.cn/newsDetail_forward_16053487",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.molixiang",
+    "name": "茉莉香",
+    "aliases": [
+      "茉莉"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "茉莉香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "凤溪"
+    ],
+    "aroma_type": "茉莉香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇和",
+      "茉莉花香显"
+    ],
+    "aroma_tags": [
+      "茉莉花香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似茉莉花。代表株系：茉莉香（凤溪字茅）、竹溜茉莉香。另有资料以柚花香替代茉莉香列入“十大”的说法，未见于标准条文。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.rouguixiang",
+    "name": "肉桂香",
+    "aliases": [
+      "肉桂"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "肉桂香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "凤溪",
+      "凤西"
+    ],
+    "aroma_type": "果香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇厚",
+      "辛香显",
+      "回甘"
+    ],
+    "aroma_tags": [
+      "肉桂香",
+      "桂皮辛香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似中药材肉桂、带桂皮辛香。注意与武夷岩茶“肉桂”品种区分，二者产区与体系不同。桂皮辛香按果香型归类并在此说明。代表株系：肉桂香（凤溪坑墘，无性植株）、山茄叶肉桂香、七星肉桂香（过江龙）。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.songzhong",
+    "name": "宋种",
+    "aliases": [
+      "宋种 1 号",
+      "东方红",
+      "团树叶",
+      "大庵宋种",
+      "大丛茶"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "宋种"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "乌岽李仔坪村",
+      "凤西大庵村"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "老丛韵味",
+      "回甘力强",
+      "耐冲泡"
+    ],
+    "aroma_tags": [
+      "随具体株系而定"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "老丛茶可按工夫茶法冲泡，前快后慢。"
+    },
+    "notes": "老丛/文化名丛类群，不是单一香型：宋种 1 号（乌岽宋茶，东方红、团树叶）归黄栀香，宋种芝兰香归芝兰香，选购与识别时应以具体株系香型为准。附录档案：乌岽李仔坪村海拔约 1150 米，树龄 600 多年，相传宋末李姓村民选育；大庵宋种（大丛茶）在凤西大庵村太平寺后，海拔约 950 米，300 多年。宋种 1 号 2016 年枯死，标本藏于潮州凤凰单丛茶博物馆，现存后代为扦插繁殖株系。树龄另有 700 余年的媒体表述，本条目采用附录档案 600 多年口径。",
+    "name_basis": "产区官方名录 T/CZTTBZ 001—2021 附录",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      },
+      {
+        "title": "抖音百科·宋种 1 号",
+        "url": "https://m.baike.com/wiki/%E5%AE%8B%E7%A7%8D1%E5%8F%B7/3370339",
+        "type": "enterprise"
+      },
+      {
+        "title": "广东岭南职业技术学院《凤凰单丛茶主要品种介绍 01：宋种 1 号》",
+        "url": "http://exp.lnc.edu.cn/suite/portal/blob?key=42884618&filename=42884618.pdf",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.xingrenxiang",
+    "name": "杏仁香",
+    "aliases": [
+      "锯朵仔",
+      "锯剁仔"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "杏仁香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "乌岽",
+      "凤西",
+      "凤溪"
+    ],
+    "aroma_type": "果香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇爽",
+      "回甘",
+      "滋味细腻"
+    ],
+    "aroma_tags": [
+      "杏仁香",
+      "坚果甜香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似杏仁、带坚果甜香。“锯朵仔（锯剁仔）”为叶片形态命名（叶片似锯齿、小而深利），与杏仁香指同一株系类群，不另设节点。代表株系：锯剁仔（乌岽湖厝，无性植株）、杏仁香（凤西乌岽脚）、金鹏杏仁香。辛甜坚果香按果香型归类。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "T/CZTTBZ 002—2021 凤凰单丛（枞）茶命名规则",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528564/3842480.pdf",
+        "type": "standard"
+      },
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.yelaixiang",
+    "name": "夜来香",
+    "aliases": [
+      "夜来"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "夜来香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "乌岽",
+      "凤西"
+    ],
+    "aroma_type": "夜来香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇爽",
+      "花香幽远"
+    ],
+    "aroma_tags": [
+      "夜来香花香气",
+      "夜合花香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似夜来香（夜合）花，幽长。代表株系：夜来香（乌岽狮头脚）、陂头夜来香、李仔坪夜来香、夜合。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.yinhuaxiang",
+    "name": "银花香",
+    "aliases": [
+      "鸭屎香"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "银花香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "乌岽",
+      "坪坑头"
+    ],
+    "aroma_type": "品种香",
+    "roast_level": "轻焙火",
+    "flavor_tags": [
+      "甘醇",
+      "回甘力强",
+      "汤色橙黄明亮"
+    ],
+    "aroma_tags": [
+      "金银花类比花香",
+      "香气浓郁持久"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "轻焙火清香型可适当降低水温；工夫茶泡法，快进快出。"
+    },
+    "notes": "非地标/团标列举的十大香型。“鸭屎香”为民间约定俗成名：母树由魏氏从乌岽山引入，种植于俗称“鸭屎土”的黄壤茶园；一说茶农怕茶树被盗而取不雅名。T/CZTTBZ 002—2021 将“鸭屎香”列入约定俗成命名条目。据产区专家与坪坑头村茶农品鉴，认为其香气近似凤凰山野生金银花，2014 年 5 月更名为“银花香”；更名后市场仍惯称鸭屎香。更名年份另有 2012 年之说，属资料冲突。标准香型枚举中无金银花香型，故 aroma_type 记品种香并在此说明。",
+    "name_basis": "民间俗名（无标准香型依据）；团标号 T/CZTTBZ 002—2021 收录约定俗成名",
+    "fact_flags": {
+      "name": "folk",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "T/CZTTBZ 002—2021 凤凰单丛（枞）茶命名规则",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528564/3842480.pdf",
+        "type": "standard"
+      },
+      {
+        "title": "界面新闻《这 9 条凤凰单丛冷知识 70% 的潮汕人可能都不知道》",
+        "url": "https://m.jiemian.com/article/1538435.html",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.youhuaxiang",
+    "name": "柚花香",
+    "aliases": [
+      "柚花"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "柚花香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "凤北",
+      "凤西",
+      "乌岽"
+    ],
+    "aroma_type": "柚花香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "清醇",
+      "花香清雅"
+    ],
+    "aroma_tags": [
+      "柚花香气"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "不在地标与团标列举的十大香型之内，属标准附录收录的其他香型。代表株系：坑墘柚花香、官头輋柚花香、柚叶、油茶叶。另有资料以柚花香替代茉莉香列入“十大”的说法，未见于标准条文。香气、滋味为产区通行感官描述。",
+    "name_basis": "产区官方名录 T/CZTTBZ 001—2021 附录",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.yulanxiang",
+    "name": "玉兰香",
+    "aliases": [
+      "玉兰"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "玉兰香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "凤北",
+      "凤溪"
+    ],
+    "aroma_type": "玉兰香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇和",
+      "花香尚显"
+    ],
+    "aroma_tags": [
+      "玉兰花香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似玉兰花香。代表株系：官目石玉兰香（立民种）、金玉兰、字茅玉兰。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.dancong.zhilanxiang",
+    "name": "芝兰香",
+    "aliases": [
+      "芝兰"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "凤凰单丛",
+    "level": 2,
+    "parent_id": "oolong.dancong",
+    "path": [
+      "乌龙茶",
+      "凤凰单丛",
+      "芝兰香"
+    ],
+    "region": "广东省-潮州市-潮安区",
+    "mountain": [
+      "乌岽",
+      "凤西",
+      "凤北",
+      "凤溪"
+    ],
+    "aroma_type": "芝兰香型",
+    "roast_level": "中轻焙火",
+    "flavor_tags": [
+      "醇厚",
+      "老丛山韵",
+      "回甘"
+    ],
+    "aroma_tags": [
+      "芝兰花香",
+      "兰花香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "朱泥壶"
+      ],
+      "ratio": "1:12-1:18",
+      "notes": "工夫茶泡法，快进快出。"
+    },
+    "notes": "地标与团标列举的十大香型之一，香气似芝兰（兰）花香。代表株系：八仙（八仙过海）、宋种芝兰香、狮头芝兰香、鸡笼刊等。香气、滋味为产区通行感官描述。",
+    "name_basis": "地标号 DB4451/T 1—2021；团标号 T/CZTTBZ 002—2021",
+    "fact_flags": {
+      "name": "geo",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "DB4451/T 1—2021 地理标志产品 凤凰单丛（枞）茶",
+        "url": "https://www.chaozhou.gov.cn/cznyncj/attachment/0/528/528562/3842480.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "T/CZTTBZ 001—2021 凤凰单丛（枞）茶质量分级 附录名丛档案",
+        "url": "https://www.chaozhou.gov.cn/attachment/0/528/528566/3842479.pdf",
+        "type": "standard"
+      },
+      {
+        "title": "澎湃新闻·政务号 茶科普：芝兰香",
+        "url": "https://m.thepaper.cn/newsDetail_forward_16365368",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.cuiyu",
+    "name": "翠玉",
+    "aliases": [
+      "台茶13号",
+      "29仔"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": [
+      "乌龙茶",
+      "台湾乌龙",
+      "翠玉"
+    ],
+    "region": null,
+    "mountain": [],
+    "aroma_type": "品种香",
+    "roast_level": "轻焙火",
+    "flavor_tags": [
+      "甘醇"
+    ],
+    "aroma_tags": [
+      "清香",
+      "花香"
+    ],
+    "brew": {
+      "water_temp_c": "90-95",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "通行建议。"
+    },
+    "notes": "茶改场育成品种，台茶13号，俗称29仔；品种香在资料中有野姜花、槟榔花、玉兰、茉莉等不同表述，存在分歧。适制包种茶与乌龙茶。",
+    "name_basis": "茶业改良场育成品种编号：台茶13号（翠玉）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "京盛宇《台湾主要茶树品种介绍：一次搞懂青心乌龙、金萱与常见台茶编号》",
+        "url": "https://www.jsy-tea.com/blog/posts/tea-cultivar",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.dongding",
+    "name": "冻顶乌龙",
+    "aliases": [
+      "冻顶茶"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": [
+      "乌龙茶",
+      "台湾乌龙",
+      "冻顶乌龙"
+    ],
+    "region": "台湾-南投县-鹿谷乡",
+    "mountain": [
+      "冻顶山",
+      "凤凰村",
+      "永隆村",
+      "彰雅村"
+    ],
+    "aroma_type": "焙火香型",
+    "roast_level": "中焙火",
+    "flavor_tags": [
+      "醇厚",
+      "甘润"
+    ],
+    "aroma_tags": [
+      "焙火香",
+      "花果香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "紫砂壶"
+      ],
+      "ratio": "1:15",
+      "notes": "中焙火，可用沸水冲泡；通行建议。"
+    },
+    "notes": "半球形布包揉捻，中发酵（约30–40%）中焙火；原料以青心乌龙为主。传统重焙路线与清香路线并存。",
+    "name_basis": "产区农会与地方名茶名录（冻顶乌龙茶）；无大陆国标适用",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "农业部农业易游网（农委会农业观光）《お茶の香りをたどる旅：台湾のお茶》",
+        "url": "https://ezgo.ardswc.gov.tw/ja/column/4879/",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.dongfang-meiren",
+    "name": "东方美人",
+    "aliases": [
+      "白毫乌龙",
+      "膨风茶",
+      "椪风茶",
+      "香槟乌龙"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": [
+      "乌龙茶",
+      "台湾乌龙",
+      "东方美人"
+    ],
+    "region": "台湾-新竹县-峨眉乡",
+    "mountain": [
+      "北埔",
+      "峨眉",
+      "头份",
+      "三湾",
+      "头屋",
+      "石碇",
+      "坪林"
+    ],
+    "aroma_type": "蜜香型",
+    "roast_level": "不焙火",
+    "flavor_tags": [
+      "甜润",
+      "不苦涩"
+    ],
+    "aroma_tags": [
+      "蜜香",
+      "熟果香",
+      "花果香"
+    ],
+    "brew": {
+      "water_temp_c": "85-90",
+      "vessel": [
+        "白瓷盖碗",
+        "瓷壶"
+      ],
+      "ratio": "1:15",
+      "notes": "重发酵但不重焙，水温过高易损失蜜香；通行建议。"
+    },
+    "notes": "重发酵（约60–80%，传统竹苗产区可达75–85%），不重焙；原料须经小绿叶蝉（Jacobiasca formosana）着涎，采带虫咬痕嫩芽，茶园不施农药诱虫。着涎触发植株防御反应，加工过程中芳樟醇氧化物、苯甲醇、2-苯乙醇等挥发性成分增加。产地另含桃园市及新北市石碇、坪林。",
+    "name_basis": "产区农会评鉴规范（东方美人茶/膨风茶）；无大陆国标适用",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "新竹县峨眉乡农会《110年度新竹县夏季东方美人茶（膨风茶）优良茶评鉴竞赛实施计划》",
+        "url": "https://www.bps.org.tw/upload/files/110%20%E5%B9%B4%E5%BA%A6%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%A4%8F%E5%AD%A3%E6%9D%B1%E6%96%B9%E7%BE%8E%E4%BA%BA%E8%8C%B6%EF%BC%88%E8%86%A8%E9%A2%A8%E8%8C%B6%EF%BC%89%E5%84%AA%E8%89%AF%E8%8C%B6%E8%A9%95%E9%91%91%E7%AB%B6%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB(2).pdf",
+        "type": "official"
+      },
+      {
+        "title": "Cho JY, Mizutani M, Shimizu B, 等. Chemical Profiling and Gene Expression Profiling during the Manufacturing Process of Taiwan Oolong Tea \"Oriental Beauty\". Bioscience, Biotechnology, and Biochemistry, 2007, 71(6):1476–1486",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17587678/",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.gaba",
+    "name": "GABA佳叶龙茶",
+    "aliases": [
+      "GABA茶",
+      "佳叶龙茶",
+      "金白龙茶"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": [
+      "乌龙茶",
+      "台湾乌龙",
+      "GABA佳叶龙茶"
+    ],
+    "region": null,
+    "mountain": [],
+    "aroma_type": "清香型",
+    "roast_level": "轻焙火",
+    "flavor_tags": [
+      "醇爽甘甜"
+    ],
+    "aroma_tags": [
+      "果酸",
+      "花香"
+    ],
+    "brew": {
+      "water_temp_c": "90-95",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "通行建议。"
+    },
+    "notes": "特殊工艺型乌龙：做青环节加入厌氧（无氧/充氮）处理，使谷氨酸转化为γ-胺基丁酸（GABA）。1987年日本研究发表，1994年茶业改良场将技术引进台湾；学术综述引用的一般标准为每100g干茶GABA含量150mg以上。原料常用台茶12号（金萱）。",
+    "name_basis": "茶业改良场引进厌氧工艺制得之茶类；学术文献称 GABA tea",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "Understanding Young Taiwanese Consumers' Acceptance, Sensory Profile, and Drivers of Liking for GABA Oolong Tea Beverages with Cold Infusions. Foods, 2022, 11:2989",
+        "url": "https://pdfs.semanticscholar.org/3bc6/72d9e9fe27d41ba2ae107467043ccdd8964b.pdf",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.gaoshan",
+    "name": "高山茶",
+    "aliases": [
+      "阿里山茶",
+      "梨山茶",
+      "杉林溪茶"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": [
+      "乌龙茶",
+      "台湾乌龙",
+      "高山茶"
+    ],
+    "region": "台湾-嘉义县-阿里山乡",
+    "mountain": [
+      "阿里山",
+      "梨山",
+      "杉林溪",
+      "大禹岭",
+      "奇莱山",
+      "玉山"
+    ],
+    "aroma_type": "清香型",
+    "roast_level": "轻焙火",
+    "flavor_tags": [
+      "清冽",
+      "回甘持久"
+    ],
+    "aroma_tags": [
+      "花香",
+      "果香"
+    ],
+    "brew": {
+      "water_temp_c": "85-90",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "轻发酵轻焙，水温略低；通行建议。"
+    },
+    "notes": "产区型通称，非品种；指海拔1000公尺以上茶园所产乌龙，原料可为青心乌龙、金萱、四季春等。阿里山属嘉义县，梨山属台中市和平区，杉林溪属南投县竹山镇。",
+    "name_basis": "农业部技术资料通用产区型名称；非登记品种名",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "农业部农业易游网（农委会农业观光）《お茶の香りをたどる旅：台湾のお茶》",
+        "url": "https://ezgo.ardswc.gov.tw/ja/column/4879/",
+        "type": "official"
+      },
+      {
+        "title": "Nihao Expat, Chinese Tea — Taiwan（Alishan、Shanlinxi、Lishan 等茶区海拔与品种）",
+        "url": "https://nihaoexpat.com/en/chay/region/taiwan/",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.hongshui-wulong",
+    "name": "红水乌龙",
+    "aliases": [
+      "红水茶"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": [
+      "乌龙茶",
+      "台湾乌龙",
+      "红水乌龙"
+    ],
+    "region": "台湾-南投县-鹿谷乡",
+    "mountain": [
+      "鹿谷",
+      "梨山",
+      "宜兰"
+    ],
+    "aroma_type": "焙火香型",
+    "roast_level": "足焙火",
+    "flavor_tags": [
+      "醇厚",
+      "汤感红橙"
+    ],
+    "aroma_tags": [
+      "焙火香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "紫砂壶"
+      ],
+      "ratio": "1:15",
+      "notes": "重焙火茶可用沸水；通行建议。"
+    },
+    "notes": "传统深发酵（约40–60%）足焙火路线，茶汤呈红橙色；为早期传统冻顶风格的延续称呼，后段市场为区别于清香型乌龙而称「红水」。相关资料多为二手整理，历史细节待核实。",
+    "name_basis": "民间/市场通行叫法，无标准出处",
+    "fact_flags": {
+      "name": "folk",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "thetea.app《红水乌龙》（二手产业资料，供参考）",
+        "url": "https://thetea.app/zh-hk/article/hongshui-wulong",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.jinxuan",
+    "name": "金萱",
+    "aliases": [
+      "台茶12号",
+      "27仔"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": [
+      "乌龙茶",
+      "台湾乌龙",
+      "金萱"
+    ],
+    "region": null,
+    "mountain": [],
+    "aroma_type": "品种香",
+    "roast_level": "轻焙火",
+    "flavor_tags": [
+      "醇厚",
+      "滑口"
+    ],
+    "aroma_tags": [
+      "轻淡奶香",
+      "花香"
+    ],
+    "brew": {
+      "water_temp_c": "90-95",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "通行建议。"
+    },
+    "notes": "茶改场育成品种，台茶12号，俗称27仔；1981年正式命名，茶改场品种目录原始页面本轮未能访问逐项核对。奶香为品种香的市场描述，非外加香精；市售若奶香浓烈异常，存在人工调香可能，需与品种自带的轻淡奶香区分。适制清香型乌龙，全省各茶区均可种植。",
+    "name_basis": "茶业改良场育成品种编号：台茶12号（金萱）",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "Understanding Young Taiwanese Consumers' Acceptance, Sensory Profile, and Drivers of Liking for GABA Oolong Tea Beverages with Cold Infusions. Foods, 2022, 11:2989",
+        "url": "https://pdfs.semanticscholar.org/3bc6/72d9e9fe27d41ba2ae107467043ccdd8964b.pdf",
+        "type": "academic"
+      },
+      {
+        "title": "京盛宇《台湾主要茶树品种介绍：一次搞懂青心乌龙、金萱与常见台茶编号》",
+        "url": "https://www.jsy-tea.com/blog/posts/tea-cultivar",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.muzha-tieguanyin",
+    "name": "木栅铁观音",
+    "aliases": [
+      "正欉铁观音"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": [
+      "乌龙茶",
+      "台湾乌龙",
+      "木栅铁观音"
+    ],
+    "region": "台湾-台北市-文山区",
+    "mountain": [
+      "木栅",
+      "指南山（樟湖山）",
+      "猫空"
+    ],
+    "aroma_type": "焙火香型",
+    "roast_level": "足焙火",
+    "flavor_tags": [
+      "喉韵醇厚"
+    ],
+    "aroma_tags": [
+      "焙火香",
+      "熟果香",
+      "焦糖坚果香"
+    ],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": [
+        "白瓷盖碗",
+        "紫砂壶"
+      ],
+      "ratio": "1:15",
+      "notes": "重焙火茶可用沸水；通行建议。"
+    },
+    "notes": "中深发酵（约40–50%），布包团揉、多次炭火复焙；「正欉铁观音」指铁观音品种原料。木栅园区间作四季春、武夷、梅占、金萱等，所产茶不必然是铁观音。",
+    "name_basis": "产区地方名茶名录（木栅铁观音）；品种引自安溪",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "新北市农会《新北好茶》",
+        "url": "https://ntcfa.org.tw/portfolio-item/%E6%96%B0%E5%8C%97%E5%A5%BD%E8%8C%B6/",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.sijichun",
+    "name": "四季春",
+    "aliases": [
+      "辉仔茶",
+      "六季香",
+      "四季仔"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": [
+      "乌龙茶",
+      "台湾乌龙",
+      "四季春"
+    ],
+    "region": null,
+    "mountain": [],
+    "aroma_type": "花香型",
+    "roast_level": "轻焙火",
+    "flavor_tags": [
+      "清甜"
+    ],
+    "aroma_tags": [
+      "高扬花香"
+    ],
+    "brew": {
+      "water_temp_c": "90-95",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "通行建议。"
+    },
+    "notes": "北部茶农自茶园自然杂交后代中选出的民间选育品种，无台茶编号；早生高产，一年可多采，是饮料茶常见原料。具体亲本来源资料说法不一，待核实。",
+    "name_basis": "民间选育品种，无台茶编号；民间与市场通行名称",
+    "fact_flags": {
+      "name": "folk",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "京盛宇《台湾主要茶树品种介绍：一次搞懂青心乌龙、金萱与常见台茶编号》",
+        "url": "https://www.jsy-tea.com/blog/posts/tea-cultivar",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.wenshan-baozhong",
+    "name": "文山包种",
+    "aliases": [
+      "包种茶"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": [
+      "乌龙茶",
+      "台湾乌龙",
+      "文山包种"
+    ],
+    "region": "台湾-新北市-坪林区",
+    "mountain": [
+      "坪林",
+      "石碇",
+      "深坑",
+      "新店",
+      "汐止",
+      "南港",
+      "木栅"
+    ],
+    "aroma_type": "花香型",
+    "roast_level": "轻焙火",
+    "flavor_tags": [
+      "甘醇滑润",
+      "有活性"
+    ],
+    "aroma_tags": [
+      "花香",
+      "清香幽雅"
+    ],
+    "brew": {
+      "water_temp_c": "85-90",
+      "vessel": [
+        "白瓷盖碗",
+        "瓷壶"
+      ],
+      "ratio": "1:15",
+      "notes": "轻发酵清香型，水温不宜过高；通行建议。"
+    },
+    "notes": "条型乌龙，轻发酵（约7–15%）轻焙火；主产于大文山片区，坪林为主要产地。与南部冻顶并称「北包种、南冻顶」。",
+    "name_basis": "产区农会与地方名茶名录（文山包种茶）；无大陆国标适用",
+    "fact_flags": {
+      "name": "official",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "新北市农会《新北好茶》",
+        "url": "https://ntcfa.org.tw/portfolio-item/%E6%96%B0%E5%8C%97%E5%A5%BD%E8%8C%B6/",
+        "type": "official"
+      },
+      {
+        "title": "新北市坪林茶业博物馆官方介绍（Pinglin Tea Museum of New Taipei City）",
+        "url": "https://www.tea.ntpc.gov.tw/tea_en/xmdoc/cont?xsmsid=0G274529165146157074",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.wuyi.shuixian.laocong",
+    "name": "老丛水仙",
+    "aliases": [
+      "老枞水仙",
+      "老欉水仙"
+    ],
+    "category": "乌龙茶",
+    "subcategory": "武夷岩茶",
+    "level": 3,
+    "parent_id": "oolong.wuyi.shuixian",
+    "path": [
+      "乌龙茶",
+      "武夷岩茶",
+      "水仙",
+      "老丛水仙"
+    ],
+    "region": "福建省-南平市-武夷山市",
+    "mountain": [],
+    "aroma_type": "品种香",
+    "roast_level": "足焙火",
+    "flavor_tags": [
+      "浓醇厚重",
+      "丛味"
+    ],
+    "aroma_tags": [
+      "木质香",
+      "粽叶香",
+      "青苔香",
+      "兰花香"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15~1:20",
+      "notes": "通行功夫茶泡法，非标准强制；前几泡快出汤，逐泡延长。"
+    },
+    "notes": "由树龄较高的水仙茶树制成的商品形态。“丛味”为木质、粽叶、青苔等复合感受，属主观风味描述。树龄门槛无国标界定：民间有50年以上、60年以上、30/60/100年分级等不同说法 [待核实]。丛味为木质、粽叶、青苔、兰花香复合感受，无单一花型，归品种特征香。树龄高、内质丰厚，传统足火/高火焙制，退火后饮用。",
+    "name_basis": "民间商品名（无标准依据）",
+    "fact_flags": {
+      "name": "folk",
+      "flavor": "subjective"
+    },
+    "sources": [
+      {
+        "title": "南平市人民政府：武夷岩茶：山川秀气所钟 岩骨花香之胜",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-02-06/731780733.html",
+        "type": "official"
+      },
+      {
+        "title": "武夷茶区茶树品种资料汇编（转载）",
+        "url": "https://m.sohu.com/a/121307863_488910/",
+        "type": "academic"
+      },
+      {
+        "title": "南平市人民政府：浅谈岩茶炭焙的重要性",
+        "url": "https://np.gov.cn/cms/html/npszf/2025-11-27/732732114.html",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.anxi.tieguanyin.chenxiang",
+    "name": "陈香型铁观音",
+    "aliases": [],
+    "category": "乌龙茶",
+    "subcategory": "安溪乌龙",
+    "level": 3,
+    "parent_id": "oolong.anxi.tieguanyin",
+    "path": [
+      "乌龙茶",
+      "安溪乌龙",
+      "铁观音",
+      "陈香型铁观音"
+    ],
+    "region": "福建省-泉州市-安溪县",
+    "mountain": [],
+    "aroma_type": "陈香型",
+    "roast_level": "随工艺而定",
+    "flavor_tags": [
+      "醇和",
+      "回甘"
+    ],
+    "aroma_tags": [
+      "陈香"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗",
+        "紫砂壶"
+      ],
+      "ratio": "1:15",
+      "notes": "陈香型冲泡参数标准未单列；可用沸水、适当延长浸泡，属通行建议 [待核实]。"
+    },
+    "notes": "精制工艺：烘（焙）足干（温度 70℃～140℃，含水率宜低于 6%）后摊凉匀堆，贮存后包装；贮存环境要求干燥、避光、防潮、防异味，按 GB/T 30375 规定贮存 5 年及以上。标准感官指标：香气陈香浓纯或纯正，滋味醇和回甘、有音韵，汤色橙黄或橙红清澈。市场上关于陈香年份的其他说法多为行业惯例 [待核实]。",
+    "name_basis": "GB/T 19598-2025",
+    "fact_flags": {
+      "name": "standard",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "GB/T 19598-2025 地理标志产品质量要求 安溪铁观音（全文 PDF）",
+        "url": "https://www.co-tea.com/mtsc/uploads/About/202603101117556790be8.pdf",
+        "type": "geo"
+      }
+    ]
+  },
+  {
+    "id": "oolong.anxi.tieguanyin.nongxiang",
+    "name": "浓香型铁观音",
+    "aliases": [],
+    "category": "乌龙茶",
+    "subcategory": "安溪乌龙",
+    "level": 3,
+    "parent_id": "oolong.anxi.tieguanyin",
+    "path": [
+      "乌龙茶",
+      "安溪乌龙",
+      "铁观音",
+      "浓香型铁观音"
+    ],
+    "region": "福建省-泉州市-安溪县",
+    "mountain": [],
+    "aroma_type": "焙火香型",
+    "roast_level": "中足焙火",
+    "flavor_tags": [
+      "醇厚",
+      "甘爽"
+    ],
+    "aroma_tags": [
+      "浓郁",
+      "持久"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗",
+        "紫砂壶"
+      ],
+      "ratio": "1:15",
+      "notes": "DB35/T 1623-2016：110 mL 容器投茶约 8 g，首泡 30 s～40 s，之后每次递增约 10 s。"
+    },
+    "notes": "精制工艺含烘焙工序，可采用炭焙或电焙，烘焙温度控制在 90℃～150℃，目的为降低含水率、祛除杂气、提香并促进内含物适当转化。标准感官指标：香气浓郁持久，滋味醇厚甘爽、有音韵，汤色金黄或深金黄清澈。",
+    "name_basis": "GB/T 19598-2025",
+    "fact_flags": {
+      "name": "standard",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "GB/T 19598-2025 地理标志产品质量要求 安溪铁观音（全文 PDF）",
+        "url": "https://www.co-tea.com/mtsc/uploads/About/202603101117556790be8.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "DB35/T 1623-2016 铁观音冲泡与品鉴方法（全文）",
+        "url": "https://dbba.sacinfo.org.cn/portal/download/6c84219190e41499281dd3f9fbec5e13",
+        "type": "standard"
+      }
+    ]
+  },
+  {
+    "id": "oolong.anxi.tieguanyin.qingxiang",
+    "name": "清香型铁观音",
+    "aliases": [],
+    "category": "乌龙茶",
+    "subcategory": "安溪乌龙",
+    "level": 3,
+    "parent_id": "oolong.anxi.tieguanyin",
+    "path": [
+      "乌龙茶",
+      "安溪乌龙",
+      "铁观音",
+      "清香型铁观音"
+    ],
+    "region": "福建省-泉州市-安溪县",
+    "mountain": [],
+    "aroma_type": "清香型",
+    "roast_level": "轻焙火",
+    "flavor_tags": [
+      "鲜醇甘爽"
+    ],
+    "aroma_tags": [
+      "清高",
+      "持久"
+    ],
+    "brew": {
+      "water_temp_c": "100",
+      "vessel": [
+        "白瓷盖碗"
+      ],
+      "ratio": "1:15",
+      "notes": "DB35/T 1623-2016：110 mL 容器投茶约 7 g，首泡 40 s～60 s，之后每次递增约 10 s。“清香型用 90℃～95℃ 水、不宜沸水直冲”属日常品饮通行建议，未见标准条文支撑 [待核实]。"
+    },
+    "notes": "精制工艺为毛茶经拣剔归堆拼配后以文火低温慢烘烘干。标准感官指标：香气高香至清高持久，滋味鲜醇甘爽、有音韵，汤色金黄明亮。“轻发酵”为行业风格概括，国标未规定具体发酵度数值 [待核实]。",
+    "name_basis": "GB/T 19598-2025",
+    "fact_flags": {
+      "name": "standard",
+      "flavor": "consensus"
+    },
+    "sources": [
+      {
+        "title": "GB/T 19598-2025 地理标志产品质量要求 安溪铁观音（全文 PDF）",
+        "url": "https://www.co-tea.com/mtsc/uploads/About/202603101117556790be8.pdf",
+        "type": "geo"
+      },
+      {
+        "title": "DB35/T 1623-2016 铁观音冲泡与品鉴方法（全文）",
+        "url": "https://dbba.sacinfo.org.cn/portal/download/6c84219190e41499281dd3f9fbec5e13",
+        "type": "standard"
+      }
+    ]
+  }
+]

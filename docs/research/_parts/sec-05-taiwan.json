@@ -1,0 +1,369 @@
+[
+  {
+    "id": "oolong.taiwan",
+    "name": "台湾乌龙",
+    "aliases": [],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 1,
+    "parent_id": "oolong",
+    "path": ["乌龙茶", "台湾乌龙"],
+    "region": "台湾",
+    "mountain": ["鹿谷", "名间", "坪林", "石碇", "木栅", "阿里山", "梨山", "杉林溪", "瑞穗", "龙潭"],
+    "aroma_type": null,
+    "roast_level": null,
+    "flavor_tags": [],
+    "aroma_tags": [],
+    "brew": null,
+    "notes": "本节点为台湾乌龙产区族，不是单一产地；region 填「台湾」，不套用大陆「省-市-县」三级行政区划写法。族内覆盖文山包种、冻顶乌龙、高山茶、东方美人、金萱、翠玉、四季春、木栅铁观音、红水乌龙、GABA佳叶龙茶；山场数组列出本族涉及的主要茶区，具体茶类的产地与微产区以各 level-2 条目为准。台湾不适用大陆国标，名称依据来自茶改场、农粮署、产区农会评鉴规范与地方名茶名录。",
+    "name_basis": "产区族名称；无大陆国标适用",
+    "fact_flags": { "name": "official", "flavor": "n/a" },
+    "sources": [
+      {
+        "title": "农业部农业易游网（农委会农业观光）《お茶の香りをたどる旅：台湾のお茶》",
+        "url": "https://ezgo.ardswc.gov.tw/ja/column/4879/",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.wenshan-baozhong",
+    "name": "文山包种",
+    "aliases": ["包种茶"],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": ["乌龙茶", "台湾乌龙", "文山包种"],
+    "region": "台湾-新北市-坪林区",
+    "mountain": ["坪林", "石碇", "深坑", "新店", "汐止", "南港", "木栅"],
+    "aroma_type": "花香型",
+    "roast_level": "轻焙火",
+    "flavor_tags": ["甘醇滑润", "有活性"],
+    "aroma_tags": ["花香", "清香幽雅"],
+    "brew": {
+      "water_temp_c": "85-90",
+      "vessel": ["白瓷盖碗", "瓷壶"],
+      "ratio": "1:15",
+      "notes": "轻发酵清香型，水温不宜过高；通行建议。"
+    },
+    "notes": "条型乌龙，轻发酵（约7–15%）轻焙火；主产于大文山片区，坪林为主要产地。与南部冻顶并称「北包种、南冻顶」。",
+    "name_basis": "产区农会与地方名茶名录（文山包种茶）；无大陆国标适用",
+    "fact_flags": { "name": "official", "flavor": "consensus" },
+    "sources": [
+      {
+        "title": "新北市农会《新北好茶》",
+        "url": "https://ntcfa.org.tw/portfolio-item/%E6%96%B0%E5%8C%97%E5%A5%BD%E8%8C%B6/",
+        "type": "official"
+      },
+      {
+        "title": "新北市坪林茶业博物馆官方介绍（Pinglin Tea Museum of New Taipei City）",
+        "url": "https://www.tea.ntpc.gov.tw/tea_en/xmdoc/cont?xsmsid=0G274529165146157074",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.dongding",
+    "name": "冻顶乌龙",
+    "aliases": ["冻顶茶"],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": ["乌龙茶", "台湾乌龙", "冻顶乌龙"],
+    "region": "台湾-南投县-鹿谷乡",
+    "mountain": ["冻顶山", "凤凰村", "永隆村", "彰雅村"],
+    "aroma_type": "焙火香型",
+    "roast_level": "中焙火",
+    "flavor_tags": ["醇厚", "甘润"],
+    "aroma_tags": ["焙火香", "花果香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "紫砂壶"],
+      "ratio": "1:15",
+      "notes": "中焙火，可用沸水冲泡；通行建议。"
+    },
+    "notes": "半球形布包揉捻，中发酵（约30–40%）中焙火；原料以青心乌龙为主。传统重焙路线与清香路线并存。",
+    "name_basis": "产区农会与地方名茶名录（冻顶乌龙茶）；无大陆国标适用",
+    "fact_flags": { "name": "official", "flavor": "consensus" },
+    "sources": [
+      {
+        "title": "农业部农业易游网（农委会农业观光）《お茶の香りをたどる旅：台湾のお茶》",
+        "url": "https://ezgo.ardswc.gov.tw/ja/column/4879/",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.gaoshan",
+    "name": "高山茶",
+    "aliases": ["阿里山茶", "梨山茶", "杉林溪茶"],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": ["乌龙茶", "台湾乌龙", "高山茶"],
+    "region": "台湾-嘉义县-阿里山乡",
+    "mountain": ["阿里山", "梨山", "杉林溪", "大禹岭", "奇莱山", "玉山"],
+    "aroma_type": "清香型",
+    "roast_level": "轻焙火",
+    "flavor_tags": ["清冽", "回甘持久"],
+    "aroma_tags": ["花香", "果香"],
+    "brew": {
+      "water_temp_c": "85-90",
+      "vessel": ["白瓷盖碗"],
+      "ratio": "1:15",
+      "notes": "轻发酵轻焙，水温略低；通行建议。"
+    },
+    "notes": "产区型通称，非品种；指海拔1000公尺以上茶园所产乌龙，原料可为青心乌龙、金萱、四季春等。阿里山属嘉义县，梨山属台中市和平区，杉林溪属南投县竹山镇。",
+    "name_basis": "农业部技术资料通用产区型名称；非登记品种名",
+    "fact_flags": { "name": "official", "flavor": "consensus" },
+    "sources": [
+      {
+        "title": "农业部农业易游网（农委会农业观光）《お茶の香りをたどる旅：台湾のお茶》",
+        "url": "https://ezgo.ardswc.gov.tw/ja/column/4879/",
+        "type": "official"
+      },
+      {
+        "title": "Nihao Expat, Chinese Tea — Taiwan（Alishan、Shanlinxi、Lishan 等茶区海拔与品种）",
+        "url": "https://nihaoexpat.com/en/chay/region/taiwan/",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.dongfang-meiren",
+    "name": "东方美人",
+    "aliases": ["白毫乌龙", "膨风茶", "椪风茶", "香槟乌龙"],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": ["乌龙茶", "台湾乌龙", "东方美人"],
+    "region": "台湾-新竹县-峨眉乡",
+    "mountain": ["北埔", "峨眉", "头份", "三湾", "头屋", "石碇", "坪林"],
+    "aroma_type": "蜜香型",
+    "roast_level": "不焙火",
+    "flavor_tags": ["甜润", "不苦涩"],
+    "aroma_tags": ["蜜香", "熟果香", "花果香"],
+    "brew": {
+      "water_temp_c": "85-90",
+      "vessel": ["白瓷盖碗", "瓷壶"],
+      "ratio": "1:15",
+      "notes": "重发酵但不重焙，水温过高易损失蜜香；通行建议。"
+    },
+    "notes": "重发酵（约60–80%，传统竹苗产区可达75–85%），不重焙；原料须经小绿叶蝉（Jacobiasca formosana）着涎，采带虫咬痕嫩芽，茶园不施农药诱虫。着涎触发植株防御反应，加工过程中芳樟醇氧化物、苯甲醇、2-苯乙醇等挥发性成分增加。产地另含桃园市及新北市石碇、坪林。",
+    "name_basis": "产区农会评鉴规范（东方美人茶/膨风茶）；无大陆国标适用",
+    "fact_flags": { "name": "official", "flavor": "consensus" },
+    "sources": [
+      {
+        "title": "新竹县峨眉乡农会《110年度新竹县夏季东方美人茶（膨风茶）优良茶评鉴竞赛实施计划》",
+        "url": "https://www.bps.org.tw/upload/files/110%20%E5%B9%B4%E5%BA%A6%E6%96%B0%E7%AB%B9%E7%B8%A3%E5%A4%8F%E5%AD%A3%E6%9D%B1%E6%96%B9%E7%BE%8E%E4%BA%BA%E8%8C%B6%EF%BC%88%E8%86%A8%E9%A2%A8%E8%8C%B6%EF%BC%89%E5%84%AA%E8%89%AF%E8%8C%B6%E8%A9%95%E9%91%91%E7%AB%B6%E8%B3%BD%E5%AF%A6%E6%96%BD%E8%A8%88%E7%95%AB(2).pdf",
+        "type": "official"
+      },
+      {
+        "title": "Cho JY, Mizutani M, Shimizu B, 等. Chemical Profiling and Gene Expression Profiling during the Manufacturing Process of Taiwan Oolong Tea \"Oriental Beauty\". Bioscience, Biotechnology, and Biochemistry, 2007, 71(6):1476–1486",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17587678/",
+        "type": "academic"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.jinxuan",
+    "name": "金萱",
+    "aliases": ["台茶12号", "27仔"],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": ["乌龙茶", "台湾乌龙", "金萱"],
+    "region": null,
+    "mountain": [],
+    "aroma_type": "品种香",
+    "roast_level": "轻焙火",
+    "flavor_tags": ["醇厚", "滑口"],
+    "aroma_tags": ["轻淡奶香", "花香"],
+    "brew": {
+      "water_temp_c": "90-95",
+      "vessel": ["白瓷盖碗"],
+      "ratio": "1:15",
+      "notes": "通行建议。"
+    },
+    "notes": "茶改场育成品种，台茶12号，俗称27仔；1981年正式命名，茶改场品种目录原始页面本轮未能访问逐项核对。奶香为品种香的市场描述，非外加香精；市售若奶香浓烈异常，存在人工调香可能，需与品种自带的轻淡奶香区分。适制清香型乌龙，全省各茶区均可种植。",
+    "name_basis": "茶业改良场育成品种编号：台茶12号（金萱）",
+    "fact_flags": { "name": "official", "flavor": "consensus" },
+    "sources": [
+      {
+        "title": "Understanding Young Taiwanese Consumers' Acceptance, Sensory Profile, and Drivers of Liking for GABA Oolong Tea Beverages with Cold Infusions. Foods, 2022, 11:2989",
+        "url": "https://pdfs.semanticscholar.org/3bc6/72d9e9fe27d41ba2ae107467043ccdd8964b.pdf",
+        "type": "academic"
+      },
+      {
+        "title": "京盛宇《台湾主要茶树品种介绍：一次搞懂青心乌龙、金萱与常见台茶编号》",
+        "url": "https://www.jsy-tea.com/blog/posts/tea-cultivar",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.cuiyu",
+    "name": "翠玉",
+    "aliases": ["台茶13号", "29仔"],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": ["乌龙茶", "台湾乌龙", "翠玉"],
+    "region": null,
+    "mountain": [],
+    "aroma_type": "品种香",
+    "roast_level": "轻焙火",
+    "flavor_tags": ["甘醇"],
+    "aroma_tags": ["清香", "花香"],
+    "brew": {
+      "water_temp_c": "90-95",
+      "vessel": ["白瓷盖碗"],
+      "ratio": "1:15",
+      "notes": "通行建议。"
+    },
+    "notes": "茶改场育成品种，台茶13号，俗称29仔；品种香在资料中有野姜花、槟榔花、玉兰、茉莉等不同表述，存在分歧。适制包种茶与乌龙茶。",
+    "name_basis": "茶业改良场育成品种编号：台茶13号（翠玉）",
+    "fact_flags": { "name": "official", "flavor": "consensus" },
+    "sources": [
+      {
+        "title": "京盛宇《台湾主要茶树品种介绍：一次搞懂青心乌龙、金萱与常见台茶编号》",
+        "url": "https://www.jsy-tea.com/blog/posts/tea-cultivar",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.sijichun",
+    "name": "四季春",
+    "aliases": ["辉仔茶", "六季香", "四季仔"],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": ["乌龙茶", "台湾乌龙", "四季春"],
+    "region": null,
+    "mountain": [],
+    "aroma_type": "花香型",
+    "roast_level": "轻焙火",
+    "flavor_tags": ["清甜"],
+    "aroma_tags": ["高扬花香"],
+    "brew": {
+      "water_temp_c": "90-95",
+      "vessel": ["白瓷盖碗"],
+      "ratio": "1:15",
+      "notes": "通行建议。"
+    },
+    "notes": "北部茶农自茶园自然杂交后代中选出的民间选育品种，无台茶编号；早生高产，一年可多采，是饮料茶常见原料。具体亲本来源资料说法不一，待核实。",
+    "name_basis": "民间选育品种，无台茶编号；民间与市场通行名称",
+    "fact_flags": { "name": "folk", "flavor": "consensus" },
+    "sources": [
+      {
+        "title": "京盛宇《台湾主要茶树品种介绍：一次搞懂青心乌龙、金萱与常见台茶编号》",
+        "url": "https://www.jsy-tea.com/blog/posts/tea-cultivar",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.muzha-tieguanyin",
+    "name": "木栅铁观音",
+    "aliases": ["正欉铁观音"],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": ["乌龙茶", "台湾乌龙", "木栅铁观音"],
+    "region": "台湾-台北市-文山区",
+    "mountain": ["木栅", "指南山（樟湖山）", "猫空"],
+    "aroma_type": "焙火香型",
+    "roast_level": "足焙火",
+    "flavor_tags": ["喉韵醇厚"],
+    "aroma_tags": ["焙火香", "熟果香", "焦糖坚果香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "紫砂壶"],
+      "ratio": "1:15",
+      "notes": "重焙火茶可用沸水；通行建议。"
+    },
+    "notes": "中深发酵（约40–50%），布包团揉、多次炭火复焙；「正欉铁观音」指铁观音品种原料。木栅园区间作四季春、武夷、梅占、金萱等，所产茶不必然是铁观音。",
+    "name_basis": "产区地方名茶名录（木栅铁观音）；品种引自安溪",
+    "fact_flags": { "name": "official", "flavor": "consensus" },
+    "sources": [
+      {
+        "title": "新北市农会《新北好茶》",
+        "url": "https://ntcfa.org.tw/portfolio-item/%E6%96%B0%E5%8C%97%E5%A5%BD%E8%8C%B6/",
+        "type": "official"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.hongshui-wulong",
+    "name": "红水乌龙",
+    "aliases": ["红水茶"],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": ["乌龙茶", "台湾乌龙", "红水乌龙"],
+    "region": "台湾-南投县-鹿谷乡",
+    "mountain": ["鹿谷", "梨山", "宜兰"],
+    "aroma_type": "焙火香型",
+    "roast_level": "足焙火",
+    "flavor_tags": ["醇厚", "汤感红橙"],
+    "aroma_tags": ["焙火香"],
+    "brew": {
+      "water_temp_c": "95-100",
+      "vessel": ["白瓷盖碗", "紫砂壶"],
+      "ratio": "1:15",
+      "notes": "重焙火茶可用沸水；通行建议。"
+    },
+    "notes": "传统深发酵（约40–60%）足焙火路线，茶汤呈红橙色；为早期传统冻顶风格的延续称呼，后段市场为区别于清香型乌龙而称「红水」。相关资料多为二手整理，历史细节待核实。",
+    "name_basis": "民间/市场通行叫法，无标准出处",
+    "fact_flags": { "name": "folk", "flavor": "consensus" },
+    "sources": [
+      {
+        "title": "thetea.app《红水乌龙》（二手产业资料，供参考）",
+        "url": "https://thetea.app/zh-hk/article/hongshui-wulong",
+        "type": "enterprise"
+      }
+    ]
+  },
+  {
+    "id": "oolong.taiwan.gaba",
+    "name": "GABA佳叶龙茶",
+    "aliases": ["GABA茶", "佳叶龙茶", "金白龙茶"],
+    "category": "乌龙茶",
+    "subcategory": "台湾乌龙",
+    "level": 2,
+    "parent_id": "oolong.taiwan",
+    "path": ["乌龙茶", "台湾乌龙", "GABA佳叶龙茶"],
+    "region": null,
+    "mountain": [],
+    "aroma_type": "清香型",
+    "roast_level": "轻焙火",
+    "flavor_tags": ["醇爽甘甜"],
+    "aroma_tags": ["果酸", "花香"],
+    "brew": {
+      "water_temp_c": "90-95",
+      "vessel": ["白瓷盖碗"],
+      "ratio": "1:15",
+      "notes": "通行建议。"
+    },
+    "notes": "特殊工艺型乌龙：做青环节加入厌氧（无氧/充氮）处理，使谷氨酸转化为γ-胺基丁酸（GABA）。1987年日本研究发表，1994年茶业改良场将技术引进台湾；学术综述引用的一般标准为每100g干茶GABA含量150mg以上。原料常用台茶12号（金萱）。",
+    "name_basis": "茶业改良场引进厌氧工艺制得之茶类；学术文献称 GABA tea",
+    "fact_flags": { "name": "official", "flavor": "consensus" },
+    "sources": [
+      {
+        "title": "Understanding Young Taiwanese Consumers' Acceptance, Sensory Profile, and Drivers of Liking for GABA Oolong Tea Beverages with Cold Infusions. Foods, 2022, 11:2989",
+        "url": "https://pdfs.semanticscholar.org/3bc6/72d9e9fe27d41ba2ae107467043ccdd8964b.pdf",
+        "type": "academic"
+      }
+    ]
+  }
+]
