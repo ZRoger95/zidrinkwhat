@@ -55,8 +55,11 @@ const grouped = computed(() => {
 })
 
 function secondLine(entry: TeaEntry): string {
-  if (entry.aromaType && entry.aromaType !== '品种香') return entry.aromaType.replace('型', '')
-  return entry.aliases[0] ?? '品种香'
+  const aroma = entry.aromaType && entry.aromaType !== '品种香' ? entry.aromaType.replace('型', '') : ''
+  const alias = entry.aliases.find((a) => a !== entry.name) ?? ''
+  if (aroma && aroma !== entry.name) return aroma
+  if (alias) return alias
+  return entry.region.city.replace(/市$/, '')
 }
 
 function choose(entry: TeaEntry): void {
@@ -111,11 +114,6 @@ function choose(entry: TeaEntry): void {
 
       <div class="col-right">
         <template v-if="family">
-          <div class="water-row">
-            <button type="button" class="water" data-act="water" @click="emit('water')">
-              没找到？记一杯白开水
-            </button>
-          </div>
           <template v-for="[label, items] in grouped" :key="label">
             <p v-if="label !== '全部'" class="group" data-group-label>{{ label }}</p>
             <button
@@ -143,6 +141,11 @@ function choose(entry: TeaEntry): void {
               </button>
             </template>
           </template>
+          <div class="water-row">
+            <button type="button" class="water" data-act="water" @click="emit('water')">
+              没找到？记一杯白开水
+            </button>
+          </div>
         </template>
         <p v-else class="muted">先在左边选一个产区</p>
       </div>

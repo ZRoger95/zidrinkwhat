@@ -4,6 +4,7 @@ import path from 'node:path'
 const ROOT = process.cwd()
 const SRC = path.join(ROOT, 'docs/research/oolong-data.draft.json')
 const OUT = path.join(ROOT, 'src/data/dict.json')
+const PUBLIC_OUT = path.join(ROOT, 'public/dict.json')
 
 const FAMILY = {
   武夷岩茶: 'wuyi',
@@ -62,4 +63,6 @@ const dict = {
 }
 
 fs.writeFileSync(OUT, JSON.stringify(dict, null, 2) + '\n', 'utf8')
-console.log(`dict.json: ${entries.length} 条 → ${OUT}`)
+// 站点根目录也放一份，供运行时按版本热更新（部署后即生效）
+fs.writeFileSync(PUBLIC_OUT, JSON.stringify(dict, null, 2) + '\n', 'utf8')
+console.log(`dict.json: ${entries.length} 条 → ${OUT} / public/dict.json`)

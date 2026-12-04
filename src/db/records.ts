@@ -1,9 +1,17 @@
 import type { TeaRecord } from '@/data/types'
 import { getDb } from '@/db/idb'
 
+/**
+ * IndexedDB 用结构化克隆，拿不到 Vue 的响应式 Proxy。
+ * 写库前统一剥成纯对象，避免 DataCloneError。
+ */
+function plain<T>(value: T): T {
+  return JSON.parse(JSON.stringify(value)) as T
+}
+
 export async function putRecord(record: TeaRecord): Promise<void> {
   const db = await getDb()
-  await db.put('records', record)
+  await db.put('records', plain(record))
 }
 
 export async function getRecord(id: string): Promise<TeaRecord | null> {
@@ -48,10 +56,10 @@ export async function importRecords(payload: unknown): Promise<{ added: number; 
     if (!record?.id) continue
     const existing = (await db.get('records', record.id)) as TeaRecord | undefined
     if (!existing) {
-      await db.put('records', record)
+      await db.put('records', plain(record))
       added++
     } else if ((record.createdAt ?? 0) > (existing.createdAt ?? 0)) {
-      await db.put('records', record)
+      await db.put('records', plain(record))
       updated++
     }
   }

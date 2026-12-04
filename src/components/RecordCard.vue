@@ -20,7 +20,11 @@ const roast = computed(() => {
   const level = props.record.roastLevel ?? entry.value?.roastLevel ?? null
   return level ? ROAST_LABEL[level] : ''
 })
-const aroma = computed(() => entry.value?.aromaType?.replace('型', '') ?? '')
+const aroma = computed(() => {
+  const value = entry.value?.aromaType?.replace('型', '') ?? ''
+  if (!value || value === '品种香' || value === label.value) return ''
+  return value
+})
 
 function armDelete(): void {
   armed.value = true

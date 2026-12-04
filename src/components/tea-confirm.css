@@ -1,0 +1,63 @@
+/* ui-sdk 不提供样式，且不会把 scoped 属性透传到其根元素上，
+   所以这里用全局样式 + 前缀类名。 */
+.tea-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgb(44 37 33 / 32%);
+}
+.tea-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 41;
+  margin: 0 auto;
+  max-width: 480px;
+  max-height: 88dvh;
+  overflow-y: auto;
+  background: var(--paper);
+  border-radius: 20px 20px 0 0;
+  padding: 20px 16px calc(20px + env(safe-area-inset-bottom));
+  display: grid;
+  gap: 14px;
+}
+.tea-title {
+  font-size: 19px;
+  font-weight: 600;
+  margin: 0;
+}
+.tea-row {
+  display: grid;
+  gap: 6px;
+}
+.tea-row input,
+.tea-row select {
+  min-height: var(--tap);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0 12px;
+  background: var(--paper-raised);
+  width: 100%;
+  font: inherit;
+  color: inherit;
+}
+.tea-optional {
+  border-top: 1px dashed var(--line);
+  padding-top: 12px;
+  display: grid;
+  gap: 8px;
+}
+.tea-actions {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 10px;
+  position: sticky;
+  bottom: 0;
+  background: var(--paper);
+  padding-top: 8px;
+}
+.tea-actions .ghost,
+.tea-actions .primary {
+  min-height: var(--tap);
+}

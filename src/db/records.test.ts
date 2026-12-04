@@ -44,4 +44,12 @@ describe('records', () => {
     const result = await importRecords([makeRecord({ id: 'a' })])
     expect(result.added).toBe(1)
   })
+
+  it('传入响应式对象也能写入（不被 Proxy 卡住）', async () => {
+    const proxied = new Proxy(makeRecord({ id: 'r', note: '来自界面' }), {})
+    await expect(putRecord(proxied)).resolves.toBeUndefined()
+
+    const rows = await listAll()
+    expect(rows[0].note).toBe('来自界面')
+  })
 })
