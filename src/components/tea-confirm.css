@@ -1,5 +1,3 @@
-/* ui-sdk 不提供样式，且不会把 scoped 属性透传到其根元素上，
-   所以这里用全局样式 + 前缀类名。 */
 .tea-backdrop {
   position: fixed;
   inset: 0;

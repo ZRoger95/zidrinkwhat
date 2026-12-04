@@ -9,7 +9,7 @@ export function getDb(): Promise<IDBPDatabase> {
         const records = db.createObjectStore('records', { keyPath: 'id' })
         records.createIndex('date', 'date')
         db.createObjectStore('dict')
-      }
+      },
     })
   }
   return dbp

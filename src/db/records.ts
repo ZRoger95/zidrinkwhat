@@ -38,7 +38,9 @@ export async function listByDate(date: string): Promise<TeaRecord[]> {
 }
 
 function extractRecords(payload: unknown): TeaRecord[] {
-  if (Array.isArray(payload)) return payload as TeaRecord[]
+  if (Array.isArray(payload)) {
+    return payload as TeaRecord[]
+  }
   if (payload && typeof payload === 'object' && Array.isArray((payload as { records?: unknown }).records)) {
     return (payload as { records: TeaRecord[] }).records
   }
@@ -53,7 +55,9 @@ export async function importRecords(payload: unknown): Promise<{ added: number; 
   let updated = 0
 
   for (const record of incoming) {
-    if (!record?.id) continue
+    if (!record?.id) {
+      continue
+    }
     const existing = (await db.get('records', record.id)) as TeaRecord | undefined
     if (!existing) {
       await db.put('records', plain(record))

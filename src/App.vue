@@ -14,7 +14,7 @@ const tabs = [
   { name: 'today', label: '今天' },
   { name: 'history', label: '回看' },
   { name: 'collection', label: '图鉴' },
-  { name: 'settings', label: '设置' }
+  { name: 'settings', label: '设置' },
 ] as const
 </script>
 

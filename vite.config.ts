@@ -11,11 +11,11 @@ export default defineConfig({
       manifest: false,
       workbox: {
         globPatterns: ['**/*.{js,css,html,svg,png,json}'],
-        navigateFallback: '/index.html'
-      }
-    })
+        navigateFallback: '/index.html',
+      },
+    }),
   ],
   resolve: {
-    alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) }
-  }
+    alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
+  },
 })

@@ -34,12 +34,14 @@
 ### Task 1: 工程骨架与 PWA 壳
 
 **Files:**
+
 - Create: `package.json`、`vite.config.ts`、`vitest.config.ts`、`tsconfig.json`、`index.html`
 - Create: `src/main.ts`、`src/App.vue`、`src/router.ts`、`src/styles/tokens.css`
 - Create: `public/manifest.webmanifest`、`src/views/TodayView.vue`、`HistoryView.vue`、`CollectionView.vue`、`SettingsView.vue`（本任务只放占位标题）
 - Test: `src/App.test.ts`
 
 **Interfaces:**
+
 - Produces: 路由名 `today` / `history` / `collection` / `settings`；`App.vue` 底部固定 tab 栏，`<RouterView />` 在中间
 
 - [ ] **Step 1: 写失败测试**
@@ -53,7 +55,7 @@ import { routes } from './router'
 
 it('四个路由都能解析', () => {
   const router = createRouter({ history: createMemoryHistory(), routes })
-  const names = router.getRoutes().map(r => r.name)
+  const names = router.getRoutes().map((r) => r.name)
   expect(names).toEqual(expect.arrayContaining(['today', 'history', 'collection', 'settings']))
 })
 
@@ -92,40 +94,52 @@ git commit -m "chore: scaffold vue pwa shell with four routes"
 ### Task 2: 词典清洗脚本
 
 **Files:**
+
 - Create: `scripts/build-dict.mjs`
 - Create: `src/data/types.ts`
 - Generate: `src/data/dict.json`
 - Test: `src/data/dict.test.ts`
 
 **Interfaces:**
+
 - Produces:
+
 ```ts
 export type FamilyId = 'wuyi' | 'anxi' | 'dancong' | 'taiwan'
 export type RoastLevel = 'none' | 'light' | 'medium' | 'mediumFull' | 'full'
 export interface TeaEntry {
-  id: string; name: string; aliases: string[]; family: FamilyId
+  id: string
+  name: string
+  aliases: string[]
+  family: FamilyId
   parentId: string | null
   region: { province: string; city: string; county: string }
   mountain: string[]
   aromaType: string | null
   roastLevel: RoastLevel | null
-  flavorTags: string[]; aromaTags: string[]
+  flavorTags: string[]
+  aromaTags: string[]
   brew: { tempC?: number; vessel?: string } | null
   notes: string
 }
-export interface Dict { version: number; updatedAt: string; entries: TeaEntry[]; redirects: Record<string, string> }
+export interface Dict {
+  version: number
+  updatedAt: string
+  entries: TeaEntry[]
+  redirects: Record<string, string>
+}
 ```
 
 **映射规则（写死在脚本里）**
 
-| 源字段 | 目标 |
-| --- | --- |
-| `subcategory` 武夷岩茶 / 安溪乌龙 / 凤凰单丛 / 台湾乌龙 | `family` = `wuyi` / `anxi` / `dancong` / `taiwan` |
-| `region` = `福建省-泉州市-安溪县` | 按 `-` 拆成 `province` / `city` / `county`，缺项填空串 |
-| `roast_level` | `不焙火`→`none`，`轻焙火`→`light`，`中轻焙火`→`light`，`中焙火`→`medium`，`中足焙火`→`mediumFull`，`足焙火`→`full`，`随工艺而定`→`null` |
-| `level: 0` 的根节点 | 丢弃（它只是分类说明，不是可选项） |
-| `level: 1` 的四个族节点 | 保留为 `parentId: null` 的条目，双栏左列直接用它们 |
-| `notes` / `sources` | `notes` 只留字符串，`sources` 不进 dict（体积大，留在 research 文档里） |
+| 源字段                                                  | 目标                                                                                                                                    |
+| ------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `subcategory` 武夷岩茶 / 安溪乌龙 / 凤凰单丛 / 台湾乌龙 | `family` = `wuyi` / `anxi` / `dancong` / `taiwan`                                                                                       |
+| `region` = `福建省-泉州市-安溪县`                       | 按 `-` 拆成 `province` / `city` / `county`，缺项填空串                                                                                  |
+| `roast_level`                                           | `不焙火`→`none`，`轻焙火`→`light`，`中轻焙火`→`light`，`中焙火`→`medium`，`中足焙火`→`mediumFull`，`足焙火`→`full`，`随工艺而定`→`null` |
+| `level: 0` 的根节点                                     | 丢弃（它只是分类说明，不是可选项）                                                                                                      |
+| `level: 1` 的四个族节点                                 | 保留为 `parentId: null` 的条目，双栏左列直接用它们                                                                                      |
+| `notes` / `sources`                                     | `notes` 只留字符串，`sources` 不进 dict（体积大，留在 research 文档里）                                                                 |
 
 - [ ] **Step 1: 写失败测试**
 
@@ -138,15 +152,15 @@ const d = dict as Dict
 
 it('条目不少于 50 条', () => expect(d.entries.length).toBeGreaterThanOrEqual(50))
 it('id 全局唯一', () => {
-  const ids = d.entries.map(e => e.id)
+  const ids = d.entries.map((e) => e.id)
   expect(new Set(ids).size).toBe(ids.length)
 })
 it('family 只有四种', () => {
   const ok = new Set(['wuyi', 'anxi', 'dancong', 'taiwan'])
-  d.entries.forEach(e => expect(ok.has(e.family)).toBe(true))
+  d.entries.forEach((e) => expect(ok.has(e.family)).toBe(true))
 })
 it('产地三级齐全或为空串', () => {
-  d.entries.forEach(e => {
+  d.entries.forEach((e) => {
     expect(typeof e.region.province).toBe('string')
     expect(typeof e.region.county).toBe('string')
   })
@@ -180,12 +194,15 @@ git commit -m "feat(dict): build dict.json from oolong research draft"
 ### Task 3: 词典加载与旧 id 解析
 
 **Files:**
+
 - Create: `src/lib/dict.ts`
 - Modify: `src/db/idb.ts`（新建，只开 `dict` 与 `records` 两个 object store）
 - Test: `src/lib/dict.test.ts`
 
 **Interfaces:**
+
 - Produces:
+
 ```ts
 loadDict(opts?: { fetchRemote?: () => Promise<Dict | null>; readCache?: () => Promise<Dict | null>; writeCache?: (d: Dict) => Promise<void> }): Promise<Dict>
 resolveTea(dict: Dict, teaId: string): TeaEntry | null   // 跟一层 redirects
@@ -197,11 +214,19 @@ labelOf(rec: { teaId?: string; labelSnapshot?: string }, dict: Dict): string
 ```ts
 it('远端版本更新时覆盖缓存', async () => {
   const remote = { ...builtin, version: 9 }
-  const d = await loadDict({ fetchRemote: async () => remote, readCache: async () => builtin, writeCache: async () => {} })
+  const d = await loadDict({
+    fetchRemote: async () => remote,
+    readCache: async () => builtin,
+    writeCache: async () => {},
+  })
   expect(d.version).toBe(9)
 })
 it('远端失败时用缓存', async () => {
-  const d = await loadDict({ fetchRemote: async () => null, readCache: async () => builtin, writeCache: async () => {} })
+  const d = await loadDict({
+    fetchRemote: async () => null,
+    readCache: async () => builtin,
+    writeCache: async () => {},
+  })
   expect(d.version).toBe(builtin.version)
 })
 it('缓存也没有时用内置', async () => {
@@ -243,11 +268,14 @@ git commit -m "feat(dict): load with remote override and redirect resolution"
 ### Task 4: 记录仓储
 
 **Files:**
+
 - Create: `src/db/records.ts`
 - Test: `src/db/records.test.ts`（用 `fake-indexeddb`）
 
 **Interfaces:**
+
 - Produces:
+
 ```ts
 putRecord(r: TeaRecord): Promise<void>
 listAll(): Promise<TeaRecord[]>              // 按 date 倒序，同日按 createdAt 升序
@@ -278,7 +306,7 @@ it('按日期倒序列出，同日按录入顺序', async () => {
   await putRecord({ ...recA, date: '2026-12-03' })
   await putRecord({ ...recB, date: '2026-12-04', createdAt: 2 })
   await putRecord({ ...recC, date: '2026-12-04', createdAt: 1 })
-  expect((await listAll()).map(r => r.id)).toEqual([recC.id, recB.id, recA.id])
+  expect((await listAll()).map((r) => r.id)).toEqual([recC.id, recB.id, recA.id])
 })
 ```
 
@@ -308,11 +336,14 @@ git commit -m "feat(db): record store with idempotent import"
 ### Task 5: 覆盖统计与徽章
 
 **Files:**
+
 - Create: `src/lib/stats.ts`、`src/lib/badges.ts`
 - Test: `src/lib/stats.test.ts`、`src/lib/badges.test.ts`
 
 **Interfaces:**
+
 - Produces:
+
 ```ts
 computeCoverage(records: TeaRecord[], dict: Dict): { cups: number; days: number; families: string[]; counties: string[]; aromas: string[] }
 computeStreak(records: TeaRecord[]): number          // 以今天为终点往前数
@@ -337,12 +368,12 @@ it('今天没记则连续为 0', () => {
   expect(computeStreak([d('2026-12-03')], '2026-12-04')).toBe(0)
 })
 it('「四山」需要四个 family 各一杯', () => {
-  const b = computeBadges([wuyiRec, anxiRec, dancongRec], builtin).find(x => x.id === 'four-mountains')!
+  const b = computeBadges([wuyiRec, anxiRec, dancongRec], builtin).find((x) => x.id === 'four-mountains')!
   expect(b.earned).toBe(false)
   expect(b.progress).toEqual({ have: 3, need: 4 })
 })
 it('徽章能给出凭据记录 id', () => {
-  const b = computeBadges([dancongRec], builtin).find(x => x.id === 'first-cup')!
+  const b = computeBadges([dancongRec], builtin).find((x) => x.id === 'first-cup')!
   expect(b.evidenceIds).toEqual([dancongRec.id])
 })
 ```
@@ -373,11 +404,14 @@ git commit -m "feat(stats): coverage, streak and badges"
 ### Task 6: 别名词典搜索
 
 **Files:**
+
 - Create: `src/lib/search.ts`
 - Test: `src/lib/search.test.ts`
 
 **Interfaces:**
+
 - Produces:
+
 ```ts
 buildIndex(entries: TeaEntry[]): SearchItem[]     // SearchItem = { id, haystack, entry }
 search(index: SearchItem[], q: string, limit = 20): TeaEntry[]
@@ -427,11 +461,13 @@ git commit -m "feat(search): alias-aware local index"
 ### Task 7: 今天页与上一款提问
 
 **Files:**
+
 - Create: `src/components/RecordCard.vue`、`src/components/LastTeaPrompt.vue`
 - Modify: `src/views/TodayView.vue`
 - Test: `src/views/TodayView.test.ts`
 
 **Interfaces:**
+
 - Consumes: `listByDate`、`putRecord`、`deleteRecord`（Task 4）、`labelOf`（Task 3）
 - Produces: 事件 `pick-tea`（打开选茶）、`confirm-last`（沿用上一款）；RecordCard 事件 `edit` / `delete` / `claim`
 
@@ -492,10 +528,12 @@ git commit -m "feat(today): date strip, explicit last-tea prompt, record actions
 ### Task 8: 双栏选茶与确认卡片
 
 **Files:**
+
 - Create: `src/components/TeaPicker.vue`、`src/components/TeaConfirmSheet.vue`、`src/components/FlavorTags.vue`
 - Test: `src/components/TeaPicker.test.ts`
 
 **Interfaces:**
+
 - Consumes: `buildIndex` / `search`（Task 6）、`resolveTea` / `labelOf`（Task 3）
 - Produces: `TeaPicker` 事件 `select(entry: TeaEntry)`、`water()`；`TeaConfirmSheet` props `{ entry, draft }`，事件 `save(record)` / `cancel`
 
@@ -565,10 +603,12 @@ git commit -m "feat(picker): two-column family/entry picker on ui-sdk behaviors"
 ### Task 9: 回看页
 
 **Files:**
+
 - Modify: `src/views/HistoryView.vue`
 - Test: `src/views/HistoryView.test.ts`
 
 **Interfaces:**
+
 - Consumes: `listAll`（Task 4）、`labelOf`（Task 3）
 - Produces: `groupByMonth(records): Array<{ key: '2026-12', items: TeaRecord[] }>`
 
@@ -577,7 +617,7 @@ git commit -m "feat(picker): two-column family/entry picker on ui-sdk behaviors"
 ```ts
 it('按月分组，跨年时 key 带年份', () => {
   const g = groupByMonth([r('2026-12-04'), r('2026-12-01'), r('2025-12-31')])
-  expect(g.map(x => x.key)).toEqual(['2026-12', '2025-12'])
+  expect(g.map((x) => x.key)).toEqual(['2026-12', '2025-12'])
 })
 it('月内按日期倒序', () => {
   const g = groupByMonth([r('2026-12-01'), r('2026-12-04')])
@@ -617,11 +657,13 @@ git commit -m "feat(history): month grouping and aggregate views"
 ### Task 10: 图鉴页
 
 **Files:**
+
 - Modify: `src/views/CollectionView.vue`
 - Create: `src/components/BadgeItem.vue`
 - Test: `src/views/CollectionView.test.ts`
 
 **Interfaces:**
+
 - Consumes: `computeCoverage` / `computeBadges`（Task 5）
 
 - [ ] **Step 1: 写失败测试**
@@ -670,12 +712,15 @@ git commit -m "feat(collection): coverage grid and badge wall"
 ### Task 11: 设置页（导出与导入）
 
 **Files:**
+
 - Modify: `src/views/SettingsView.vue`
 - Create: `src/lib/exportImport.ts`
 - Test: `src/lib/exportImport.test.ts`、`src/views/SettingsView.test.ts`
 
 **Interfaces:**
+
 - Produces:
+
 ```ts
 buildExport(records: TeaRecord[], dictVersion: number): { formatVersion: 1; exportedAt: string; dictVersion: number; records: TeaRecord[] }
 parseImport(text: string): { ok: true; payload: { records: TeaRecord[] } } | { ok: false; reason: string }
@@ -730,11 +775,13 @@ git commit -m "feat(settings): export and idempotent import"
 ### Task 12: 白开水认领、离线与验收
 
 **Files:**
+
 - Modify: `src/components/RecordCard.vue`、`src/views/TodayView.vue`、`src/lib/dict.ts`
 - Create: `docs/acceptance.md`
 - Test: `src/components/RecordCard.claim.test.ts`
 
 **Interfaces:**
+
 - Consumes: `putRecord`（Task 4）、`TeaPicker`（Task 8）
 - Produces: `claim(recordId: string, entry: TeaEntry): Promise<void>` —— `kind` 改 `tea`，补 `teaId`/`labelSnapshot`/`dictVersion`，保留 `createdAt` 与 `date`
 

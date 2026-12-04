@@ -31,7 +31,7 @@ export function computeBadges(records: TeaRecord[], dict: Dict, today: string = 
       hint: '记下第一杯茶',
       earned: teas.length >= 1,
       progress: { have: Math.min(teas.length, 1), need: 1 },
-      evidenceIds: teas.slice(0, 1).map((t) => t.record.id)
+      evidenceIds: teas.slice(0, 1).map((t) => t.record.id),
     },
     {
       id: 'four-mountains',
@@ -41,7 +41,7 @@ export function computeBadges(records: TeaRecord[], dict: Dict, today: string = 
       progress: { have: coverage.families.length, need: 4 },
       evidenceIds: teas
         .filter((t, i, arr) => arr.findIndex((x) => x.entry.family === t.entry.family) === i)
-        .map((t) => t.record.id)
+        .map((t) => t.record.id),
     },
     {
       id: 'ten-aromas',
@@ -52,7 +52,7 @@ export function computeBadges(records: TeaRecord[], dict: Dict, today: string = 
       evidenceIds: teas
         .filter((t, i, arr) => arr.findIndex((x) => x.entry.aromaType === t.entry.aromaType) === i)
         .filter((t) => !!t.entry.aromaType && t.entry.aromaType.endsWith('香型'))
-        .map((t) => t.record.id)
+        .map((t) => t.record.id),
     },
     {
       id: 'seven-days',
@@ -60,7 +60,7 @@ export function computeBadges(records: TeaRecord[], dict: Dict, today: string = 
       hint: '连续七天有记录',
       earned: streak >= 7,
       progress: { have: Math.min(streak, 7), need: 7 },
-      evidenceIds: records.slice(0, 7).map((r) => r.id)
+      evidenceIds: records.slice(0, 7).map((r) => r.id),
     },
     {
       id: 'water-first',
@@ -68,8 +68,8 @@ export function computeBadges(records: TeaRecord[], dict: Dict, today: string = 
       hint: '第一次记白开水',
       earned: waters.length >= 1,
       progress: { have: Math.min(waters.length, 1), need: 1 },
-      evidenceIds: waters.slice(0, 1).map((r) => r.id)
-    }
+      evidenceIds: waters.slice(0, 1).map((r) => r.id),
+    },
   ]
 
   return badges

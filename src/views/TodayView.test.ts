@@ -1,4 +1,4 @@
-import { mount, flushPromises } from '@vue/test-utils'
+import { mount } from '@vue/test-utils'
 import { beforeEach, describe, expect, it } from 'vitest'
 import TodayView from './TodayView.vue'
 import RecordCard from '@/components/RecordCard.vue'
@@ -56,7 +56,7 @@ describe('TodayView', () => {
 describe('RecordCard', () => {
   it('删除需要二次确认', async () => {
     const w = mount(RecordCard, {
-      props: { record: makeRecord({ teaId: GUIHUA }), dict: builtinDict() }
+      props: { record: makeRecord({ teaId: GUIHUA }), dict: builtinDict() },
     })
     await w.find('[data-act="delete"]').trigger('click')
     expect(w.emitted('delete')).toBeFalsy()
@@ -67,10 +67,9 @@ describe('RecordCard', () => {
 
   it('白开水卡片给出「这不是水」', () => {
     const w = mount(RecordCard, {
-      props: { record: makeRecord({ kind: 'water' }), dict: builtinDict() }
+      props: { record: makeRecord({ kind: 'water' }), dict: builtinDict() },
     })
     expect(w.find('[data-act="claim"]').exists()).toBe(true)
     expect(w.text()).toContain('白开水')
   })
 })
-

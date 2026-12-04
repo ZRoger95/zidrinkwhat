@@ -49,7 +49,7 @@ export const FAMILY_LABEL: Record<FamilyId, string> = {
   wuyi: '武夷岩茶',
   anxi: '安溪乌龙',
   dancong: '凤凰单丛',
-  taiwan: '台湾乌龙'
+  taiwan: '台湾乌龙',
 }
 
 export const ROAST_LABEL: Record<RoastLevel, string> = {
@@ -57,7 +57,7 @@ export const ROAST_LABEL: Record<RoastLevel, string> = {
   light: '轻焙',
   medium: '中焙',
   mediumFull: '中足焙',
-  full: '足焙'
+  full: '足焙',
 }
 
 export const FLAVOR_TAGS = [
@@ -74,5 +74,5 @@ export const FLAVOR_TAGS = [
   '青味',
   '厚',
   '薄',
-  '顺'
+  '顺',
 ] as const

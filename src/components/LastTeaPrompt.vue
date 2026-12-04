@@ -9,9 +9,7 @@ const emit = defineEmits<{ confirm: []; change: [] }>()
     <h2 class="name">{{ label }}</h2>
     <p v-if="subline" class="muted">{{ subline }}</p>
     <div class="actions">
-      <button type="button" class="primary" data-act="confirm-last" @click="emit('confirm')">
-        是，就它
-      </button>
+      <button type="button" class="primary" data-act="confirm-last" @click="emit('confirm')">是，就它</button>
       <button type="button" class="ghost" data-act="change" @click="emit('change')">换一款</button>
     </div>
   </section>

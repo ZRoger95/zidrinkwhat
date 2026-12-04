@@ -28,4 +28,3 @@ describe('App', () => {
     expect(w.findAll('[data-tab]')).toHaveLength(4)
   })
 })
-

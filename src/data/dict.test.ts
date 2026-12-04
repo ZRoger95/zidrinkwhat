@@ -1,6 +1,7 @@
 import dict from './dict.json'
 import type { Dict } from './types'
 
+// eslint-disable-next-line no-restricted-syntax
 const d = dict as unknown as Dict
 
 it('条目不少于 50 条', () => {

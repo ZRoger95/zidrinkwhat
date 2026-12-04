@@ -39,7 +39,9 @@ function evidenceOf(ids: string[]): Array<{ id: string; label: string }> {
   <section class="collection">
     <section class="block card">
       <h2 class="title">产区</h2>
-      <p class="muted">已喝 {{ coverage.cups }} 杯 · {{ coverage.days }} 天 · 走过 {{ coverage.counties.length }} 个县</p>
+      <p class="muted">
+        已喝 {{ coverage.cups }} 杯 · {{ coverage.days }} 天 · 走过 {{ coverage.counties.length }} 个县
+      </p>
       <ul class="families">
         <li
           v-for="(label, key) in FAMILY_LABEL"
@@ -69,12 +71,7 @@ function evidenceOf(ids: string[]): Array<{ id: string; label: string }> {
     <section class="block">
       <h2 class="title">徽章</h2>
       <div class="badges">
-        <BadgeItem
-          v-for="badge in badges"
-          :key="badge.id"
-          :badge="badge"
-          :evidence="evidenceOf(badge.evidenceIds)"
-        />
+        <BadgeItem v-for="badge in badges" :key="badge.id" :badge="badge" :evidence="evidenceOf(badge.evidenceIds)" />
       </div>
     </section>
   </section>

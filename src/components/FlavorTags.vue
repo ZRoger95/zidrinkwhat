@@ -5,9 +5,7 @@ const props = defineProps<{ modelValue: string[] }>()
 const emit = defineEmits<{ 'update:modelValue': [value: string[]] }>()
 
 function toggle(tag: string): void {
-  const next = props.modelValue.includes(tag)
-    ? props.modelValue.filter((t) => t !== tag)
-    : [...props.modelValue, tag]
+  const next = props.modelValue.includes(tag) ? props.modelValue.filter((t) => t !== tag) : [...props.modelValue, tag]
   emit('update:modelValue', next)
 }
 </script>

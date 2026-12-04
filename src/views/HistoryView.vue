@@ -14,9 +14,7 @@ onMounted(() => {
 })
 
 const groups = computed(() => groupByMonth(records.value))
-const rows = computed(() =>
-  mode.value === 'timeline' ? [] : aggregate(records.value, dict.value, mode.value)
-)
+const rows = computed(() => (mode.value === 'timeline' ? [] : aggregate(records.value, dict.value, mode.value)))
 
 function subline(recordId: string): string {
   const record = records.value.find((r) => r.id === recordId)
@@ -36,7 +34,7 @@ function subline(recordId: string): string {
           { key: 'timeline', label: '时间线' },
           { key: 'family', label: '按产区' },
           { key: 'cultivar', label: '按品种' },
-          { key: 'aroma', label: '按香型' }
+          { key: 'aroma', label: '按香型' },
         ]"
         :key="tab.key"
         type="button"

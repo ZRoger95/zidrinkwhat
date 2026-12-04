@@ -8,10 +8,10 @@ export const routes: RouteRecordRaw[] = [
   { path: '/', name: 'today', component: TodayView },
   { path: '/history', name: 'history', component: HistoryView },
   { path: '/collection', name: 'collection', component: CollectionView },
-  { path: '/settings', name: 'settings', component: SettingsView }
+  { path: '/settings', name: 'settings', component: SettingsView },
 ]
 
 export const router = createRouter({
   history: createWebHashHistory(),
-  routes
+  routes,
 })

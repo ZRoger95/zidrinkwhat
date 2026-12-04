@@ -16,11 +16,7 @@ it('第一杯凭一条记录拿到', () => {
 })
 
 it('「四山」需要四个产区族各一杯', () => {
-  const records = [
-    makeRecord({ teaId: ROUGUI }),
-    makeRecord({ teaId: TIEGUANYIN }),
-    makeRecord({ teaId: GUIHUA })
-  ]
+  const records = [makeRecord({ teaId: ROUGUI }), makeRecord({ teaId: TIEGUANYIN }), makeRecord({ teaId: GUIHUA })]
   const badge = computeBadges(records, dict).find((b) => b.id === 'four-mountains')!
   expect(badge.earned).toBe(false)
   expect(badge.progress).toEqual({ have: 3, need: 4 })
@@ -31,7 +27,7 @@ it('集齐四个产区族后「四山」到手', () => {
     makeRecord({ teaId: ROUGUI }),
     makeRecord({ teaId: TIEGUANYIN }),
     makeRecord({ teaId: GUIHUA }),
-    makeRecord({ teaId: DONGDING })
+    makeRecord({ teaId: DONGDING }),
   ]
   expect(computeBadges(records, dict).find((b) => b.id === 'four-mountains')!.earned).toBe(true)
 })
