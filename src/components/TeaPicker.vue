@@ -11,23 +11,21 @@ const family = ref<FamilyId | null>(null)
 const expanded = ref<string | null>(null)
 const query = ref('')
 
-const families = computed(() =>
-  props.dict.entries.filter((entry) => entry.parentId === null)
-)
+const families = computed(() => props.dict.entries.filter((entry) => entry.parentId === null))
 
 const index = computed(() => buildIndex(props.dict.entries))
 const hits = computed(() => (query.value.trim() ? search(index.value, query.value, 12) : []))
 
 const rows = computed(() =>
-  family.value
-    ? props.dict.entries.filter((entry) => entry.family === family.value && entry.parentId)
-    : []
+  family.value ? props.dict.entries.filter((entry) => entry.family === family.value && entry.parentId) : [],
 )
 
-const roots = computed(() => rows.value.filter((entry) => {
-  const parent = props.dict.entries.find((e) => e.id === entry.parentId)
-  return !parent || parent.parentId === null
-}))
+const roots = computed(() =>
+  rows.value.filter((entry) => {
+    const parent = props.dict.entries.find((e) => e.id === entry.parentId)
+    return !parent || parent.parentId === null
+  }),
+)
 
 function childrenOf(id: string): TeaEntry[] {
   return props.dict.entries.filter((entry) => entry.parentId === id)
@@ -49,9 +47,7 @@ const grouped = computed(() => {
     if (!buckets.has(key)) buckets.set(key, [])
     buckets.get(key)!.push(entry)
   }
-  return [...buckets.entries()].sort(
-    (a, b) => (order.indexOf(a[0]) + 99) % 99 - ((order.indexOf(b[0]) + 99) % 99)
-  )
+  return [...buckets.entries()].sort((a, b) => ((order.indexOf(a[0]) + 99) % 99) - ((order.indexOf(b[0]) + 99) % 99))
 })
 
 function secondLine(entry: TeaEntry): string {
@@ -142,9 +138,7 @@ function choose(entry: TeaEntry): void {
             </template>
           </template>
           <div class="water-row">
-            <button type="button" class="water" data-act="water" @click="emit('water')">
-              没找到？记一杯白开水
-            </button>
+            <button type="button" class="water" data-act="water" @click="emit('water')">没找到？记一杯白开水</button>
           </div>
         </template>
         <p v-else class="muted">先在左边选一个产区</p>

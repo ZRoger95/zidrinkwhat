@@ -4,3 +4,8 @@ dev-dist
 .superpowers
 .DS_Store
 *.local
+.env
+.env.*
+!.env.example
+.agents/skills/
+.agents/bindings/

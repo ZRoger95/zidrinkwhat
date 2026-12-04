@@ -21,16 +21,18 @@ export function buildIndex(entries: TeaEntry[]): SearchItem[] {
         FAMILY_LABEL[entry.family],
         entry.region.province,
         entry.region.city,
-        entry.region.county
-      ].join(' ')
+        entry.region.county,
+      ].join(' '),
     ),
-    entry
+    entry,
   }))
 }
 
 export function search(index: SearchItem[], query: string, limit = 20): TeaEntry[] {
   const q = normalize(query)
-  if (!q) return []
+  if (!q) {
+    return []
+  }
 
   const hits = index.filter((item) => item.haystack.includes(q))
   hits.sort((a, b) => {
@@ -38,7 +40,9 @@ export function search(index: SearchItem[], query: string, limit = 20): TeaEntry
     const bn = normalize(b.entry.name)
     const aExact = an === q ? 0 : an.includes(q) ? 1 : 2
     const bExact = bn === q ? 0 : bn.includes(q) ? 1 : 2
-    if (aExact !== bExact) return aExact - bExact
+    if (aExact !== bExact) {
+      return aExact - bExact
+    }
     return a.haystack.length - b.haystack.length
   })
   return hits.slice(0, limit).map((h) => h.entry)

@@ -7,7 +7,7 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-BASE = Path(r"G:\jiemi\WorkSpace_idea\ZiDrinkWhat\docs\research")
+BASE = Path(__file__).resolve().parent.parent
 PARTS = BASE / "_parts"
 
 JSON_ORDER = ["root-oolong.json", "sec-02-wuyi.json", "sec-03-anxi.json",

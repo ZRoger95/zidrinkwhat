@@ -9,7 +9,8 @@ if (!window.matchMedia) {
     removeListener: () => {},
     addEventListener: () => {},
     removeEventListener: () => {},
-    dispatchEvent: () => false
+    dispatchEvent: () => false,
+    // eslint-disable-next-line no-restricted-syntax
   })) as unknown as typeof window.matchMedia
 }
 
@@ -18,6 +19,7 @@ if (!globalThis.ResizeObserver) {
     observe() {}
     unobserve() {}
     disconnect() {}
+    // eslint-disable-next-line no-restricted-syntax
   } as unknown as typeof ResizeObserver
 }
 

@@ -21,12 +21,20 @@ export function computeCoverage(records: TeaRecord[], dict: Dict): Coverage {
   const aromas = new Set<string>()
 
   for (const record of records) {
-    if (record.kind !== 'tea' || !record.teaId) continue
+    if (record.kind !== 'tea' || !record.teaId) {
+      continue
+    }
     const entry = resolveTea(dict, record.teaId)
-    if (!entry) continue
+    if (!entry) {
+      continue
+    }
     families.add(entry.family)
-    if (entry.region.county) counties.add(entry.region.county)
-    if (isNamedAroma(entry.aromaType)) aromas.add(entry.aromaType)
+    if (entry.region.county) {
+      counties.add(entry.region.county)
+    }
+    if (isNamedAroma(entry.aromaType)) {
+      aromas.add(entry.aromaType)
+    }
   }
 
   return {
@@ -34,14 +42,16 @@ export function computeCoverage(records: TeaRecord[], dict: Dict): Coverage {
     days: new Set(records.map((r) => r.date)).size,
     families: [...families],
     counties: [...counties],
-    aromas: [...aromas]
+    aromas: [...aromas],
   }
 }
 
 /** 以 today 为终点往前数连续有记录的天数 */
 export function computeStreak(records: TeaRecord[], today: string = todayISO()): number {
   const dates = new Set(records.map((r) => r.date))
-  if (!dates.has(today)) return 0
+  if (!dates.has(today)) {
+    return 0
+  }
 
   let streak = 0
   const [y, m, d] = today.split('-').map(Number)

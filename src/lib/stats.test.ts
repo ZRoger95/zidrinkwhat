@@ -18,11 +18,8 @@ it('白开水计入杯数和天数，不计入覆盖', () => {
 
 it('同一天多杯只算一天', () => {
   const r = computeCoverage(
-    [
-      makeRecord({ date: '2026-12-04', teaId: GUIHUA }),
-      makeRecord({ date: '2026-12-04', teaId: GUIHUA })
-    ],
-    dict
+    [makeRecord({ date: '2026-12-04', teaId: GUIHUA }), makeRecord({ date: '2026-12-04', teaId: GUIHUA })],
+    dict,
   )
   expect(r.cups).toBe(2)
   expect(r.days).toBe(1)
@@ -32,7 +29,7 @@ it('连续天数按本地日期算', () => {
   const records = [
     makeRecord({ date: '2026-12-04' }),
     makeRecord({ date: '2026-12-03' }),
-    makeRecord({ date: '2026-12-01' })
+    makeRecord({ date: '2026-12-01' }),
   ]
   expect(computeStreak(records, '2026-12-04')).toBe(2)
 })

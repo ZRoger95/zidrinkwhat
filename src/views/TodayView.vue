@@ -28,12 +28,10 @@ watch(
   () => props.date,
   (value) => {
     if (value) current.value = value
-  }
+  },
 )
 
-const dayRecords = computed(() =>
-  records.value.filter((record) => record.date === current.value)
-)
+const dayRecords = computed(() => records.value.filter((record) => record.date === current.value))
 const lastTea = computed(() => records.value.find((record) => record.kind === 'tea'))
 
 const lastSubline = computed(() => {
@@ -63,7 +61,7 @@ async function confirmLast(): Promise<void> {
     roastLevel: last.roastLevel,
     mountain: last.mountain,
     flavorTags: [],
-    dictVersion: dict.value.version
+    dictVersion: dict.value.version,
   })
   await refresh()
 }
@@ -84,7 +82,7 @@ async function claim(record: TeaRecord, entry: TeaEntry): Promise<void> {
     kind: 'tea',
     teaId: entry.id,
     labelSnapshot: entry.name,
-    dictVersion: dict.value.version
+    dictVersion: dict.value.version,
   })
   claimTarget.value = null
   pickerOpen.value = false
@@ -108,7 +106,7 @@ async function onWater(): Promise<void> {
     date: current.value,
     createdAt: Date.now(),
     flavorTags: [],
-    dictVersion: dict.value.version
+    dictVersion: dict.value.version,
   })
   pickerOpen.value = false
   await refresh()
@@ -133,7 +131,7 @@ async function save(payload: {
     mountain: payload.mountain || undefined,
     flavorTags: payload.flavorTags,
     note: payload.note || undefined,
-    dictVersion: dict.value.version
+    dictVersion: dict.value.version,
   })
   pendingEntry.value = null
   await refresh()
@@ -148,16 +146,12 @@ async function remove(id: string): Promise<void> {
 <template>
   <section class="today">
     <header class="daybar">
-      <button type="button" aria-label="前一天" data-act="prev-day" @click="current = shiftDate(current, -1)">
-        ‹
-      </button>
+      <button type="button" aria-label="前一天" data-act="prev-day" @click="current = shiftDate(current, -1)">‹</button>
       <div class="day">
         <strong>{{ formatDate(current) }}</strong>
         <span v-if="current === todayISO()" class="faint">今天</span>
       </div>
-      <button type="button" aria-label="后一天" data-act="next-day" @click="current = shiftDate(current, 1)">
-        ›
-      </button>
+      <button type="button" aria-label="后一天" data-act="next-day" @click="current = shiftDate(current, 1)">›</button>
     </header>
 
     <LastTeaPrompt
@@ -180,17 +174,9 @@ async function remove(id: string): Promise<void> {
       />
     </div>
 
-    <p v-if="!dayRecords.length && !lastTea" class="muted empty">
-      还没有记录。记下今天喝的第一杯。
-    </p>
+    <p v-if="!dayRecords.length && !lastTea" class="muted empty">还没有记录。记下今天喝的第一杯。</p>
 
-    <button
-      v-if="!pickerOpen"
-      type="button"
-      class="primary new-cup"
-      data-act="new-cup"
-      @click="openPicker"
-    >
+    <button v-if="!pickerOpen" type="button" class="primary new-cup" data-act="new-cup" @click="openPicker">
       ＋ 记一杯
     </button>
 

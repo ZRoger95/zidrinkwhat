@@ -31,6 +31,6 @@ export function makeRecord(partial: Partial<TeaRecord> = {}): TeaRecord {
     createdAt: seq,
     flavorTags: [],
     dictVersion: 1,
-    ...partial
+    ...partial,
   }
 }

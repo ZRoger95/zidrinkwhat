@@ -10,7 +10,7 @@ const FAMILY = {
   武夷岩茶: 'wuyi',
   安溪乌龙: 'anxi',
   凤凰单丛: 'dancong',
-  台湾乌龙: 'taiwan'
+  台湾乌龙: 'taiwan',
 }
 
 const ROAST = {
@@ -20,7 +20,7 @@ const ROAST = {
   中焙火: 'medium',
   中足焙火: 'mediumFull',
   足焙火: 'full',
-  随工艺而定: null
+  随工艺而定: null,
 }
 
 const draft = JSON.parse(fs.readFileSync(SRC, 'utf8'))
@@ -30,7 +30,9 @@ const entries = draft
   .filter((e) => e.level > 0)
   .map((e) => {
     const family = FAMILY[e.subcategory]
-    if (!family) throw new Error(`未知产区族: ${e.subcategory} (${e.id})`)
+    if (!family) {
+      throw new Error(`未知产区族: ${e.subcategory} (${e.id})`)
+    }
     const parts = typeof e.region === 'string' ? e.region.split('-') : []
     // 根节点（乌龙茶）不是可选项，指向它的父级一律视为 null
     const parent = e.parent_id ? byId.get(e.parent_id) : null
@@ -43,7 +45,7 @@ const entries = draft
       region: {
         province: parts[0] ?? '',
         city: parts[1] ?? '',
-        county: parts[2] ?? ''
+        county: parts[2] ?? '',
       },
       mountain: e.mountain ?? [],
       aromaType: e.aroma_type ?? null,
@@ -51,7 +53,7 @@ const entries = draft
       flavorTags: e.flavor_tags ?? [],
       aromaTags: e.aroma_tags ?? [],
       brew: e.brew ?? null,
-      notes: e.notes ?? ''
+      notes: e.notes ?? '',
     }
   })
 
@@ -59,7 +61,7 @@ const dict = {
   version: 1,
   updatedAt: new Date().toISOString().slice(0, 10),
   entries,
-  redirects: {}
+  redirects: {},
 }
 
 fs.writeFileSync(OUT, JSON.stringify(dict, null, 2) + '\n', 'utf8')

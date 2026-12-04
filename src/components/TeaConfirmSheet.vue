@@ -1,12 +1,6 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue'
-import {
-  Drawer,
-  DrawerBackdrop,
-  DrawerClose,
-  DrawerContent,
-  DrawerTitle
-} from '@ui-sdk/vue/drawer'
+import { Drawer, DrawerBackdrop, DrawerClose, DrawerContent, DrawerTitle } from '@ui-sdk/vue/drawer'
 import type { RoastLevel, TeaEntry } from '@/data/types'
 import { FAMILY_LABEL, ROAST_LABEL } from '@/data/types'
 import FlavorTags from '@/components/FlavorTags.vue'
@@ -25,7 +19,7 @@ const note = ref('')
 
 const open = computed({
   get: () => props.open,
-  set: (value: boolean) => emit('update:open', value)
+  set: (value: boolean) => emit('update:open', value),
 })
 
 watch(
@@ -36,7 +30,7 @@ watch(
     tags.value = []
     note.value = ''
   },
-  { immediate: true }
+  { immediate: true },
 )
 
 const roastOptions = Object.entries(ROAST_LABEL) as [RoastLevel, string][]
@@ -46,7 +40,7 @@ function submit(): void {
     roastLevel: roast.value,
     mountain: mountain.value.trim(),
     flavorTags: tags.value,
-    note: note.value.trim()
+    note: note.value.trim(),
   })
   open.value = false
 }
@@ -57,9 +51,7 @@ function submit(): void {
     <DrawerBackdrop class="tea-backdrop" />
     <DrawerContent v-if="entry" class="tea-sheet" data-sheet>
       <DrawerTitle class="tea-title">{{ entry.name }}</DrawerTitle>
-      <p class="muted">
-        {{ FAMILY_LABEL[entry.family] }} · {{ entry.region.city }}{{ entry.region.county }}
-      </p>
+      <p class="muted">{{ FAMILY_LABEL[entry.family] }} · {{ entry.region.city }}{{ entry.region.county }}</p>
 
       <label class="tea-row">
         <span class="faint">焙火</span>
@@ -93,4 +85,3 @@ function submit(): void {
     </DrawerContent>
   </Drawer>
 </template>
-

@@ -5,21 +5,22 @@ import { getDb } from '@/db/idb'
 const CACHE_KEY = 'current'
 
 export function builtinDict(): Dict {
-  return builtinJson as unknown as Dict
+  const raw: unknown = builtinJson
+  if (!isDict(raw)) {
+    throw new Error('内置词典格式不合法')
+  }
+  return raw
 }
 
 function isDict(v: unknown): v is Dict {
-  return (
-    !!v &&
-    typeof v === 'object' &&
-    Array.isArray((v as Dict).entries) &&
-    typeof (v as Dict).version === 'number'
-  )
+  return !!v && typeof v === 'object' && Array.isArray((v as Dict).entries) && typeof (v as Dict).version === 'number'
 }
 
 async function fetchRemoteDict(): Promise<Dict | null> {
   const res = await fetch('/dict.json', { cache: 'no-cache' })
-  if (!res.ok) return null
+  if (!res.ok) {
+    return null
+  }
   const data = await res.json()
   return isDict(data) ? data : null
 }
@@ -38,7 +39,7 @@ async function writeCachedDict(dict: Dict): Promise<void> {
 export interface DictDeps {
   fetchRemote?: () => Promise<Dict | null>
   readCache?: () => Promise<Dict | null>
-  writeCache?: (dict: Dict) => Promise<void>
+  writeCache?: (_dict: Dict) => Promise<void>
 }
 
 async function safe<T>(fn: () => Promise<T>, fallback: T): Promise<T> {
@@ -71,16 +72,22 @@ export async function loadDict(deps: DictDeps = {}): Promise<Dict> {
 /** 跟一跳 redirects；解析不到返回 null */
 export function resolveTea(dict: Dict, teaId: string): TeaEntry | null {
   const direct = dict.entries.find((e) => e.id === teaId)
-  if (direct) return direct
+  if (direct) {
+    return direct
+  }
   const target = dict.redirects?.[teaId]
-  if (target) return dict.entries.find((e) => e.id === target) ?? null
+  if (target) {
+    return dict.entries.find((e) => e.id === target) ?? null
+  }
   return null
 }
 
 export function labelOf(record: Pick<TeaRecord, 'teaId' | 'labelSnapshot'>, dict: Dict): string {
   if (record.teaId) {
     const entry = resolveTea(dict, record.teaId)
-    if (entry) return entry.name
+    if (entry) {
+      return entry.name
+    }
   }
   return record.labelSnapshot ?? '未知茶'
 }
