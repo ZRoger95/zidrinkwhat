@@ -66,3 +66,17 @@ node --experimental-strip-types scripts/checks/check-doc-budget.ts
 ## 维护本文件
 
 - 体量上限由 `scripts/checks/check-doc-budget.ts` 限制；新增规则先改现有条目，超限先删减或迁移。
+
+## Agent skills
+
+### Issue tracker
+
+Issue 与 spec 记录在 GitHub Issues（ZRoger95/zidrinkwhat），通过 `gh` CLI 读写。See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+使用默认五个 triage 标签：`needs-triage`、`needs-info`、`ready-for-agent`、`ready-for-human`、`wontfix`。See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+single-context：根目录 `GLOSSARY.md` + `docs/adr/`（按需懒创建）。See `docs/agents/domain.md`.
