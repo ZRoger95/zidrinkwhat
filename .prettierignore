@@ -5,6 +5,7 @@ coverage
 .claude
 .cursor
 .fuzz
+.github/modernize
 .screenshots
 package-lock.json
 pnpm-lock.yaml

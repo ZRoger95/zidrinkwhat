@@ -8,7 +8,16 @@ import noSourceComments from './scripts/checks/no-source-comments-rule.ts'
 const CODE_FILES = ['**/*.{js,mjs,cjs,jsx,ts,mts,cts,tsx}']
 
 export default defineConfig([
-  globalIgnores(['dist/**', 'node_modules/**', 'coverage/**', '.agents/**', '.claude/**', '.cursor/**', '.fuzz/**']),
+  globalIgnores([
+    'dist/**',
+    'node_modules/**',
+    'coverage/**',
+    '.agents/**',
+    '.claude/**',
+    '.cursor/**',
+    '.fuzz/**',
+    '.github/modernize/**',
+  ]),
   {
     files: CODE_FILES,
     languageOptions: {
