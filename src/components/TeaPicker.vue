@@ -187,6 +187,7 @@ function choose(entry: TeaEntry): void {
 .col-right {
   overflow-y: auto;
   display: grid;
+  grid-auto-rows: min-content;
   align-content: start;
   gap: 6px;
   padding-right: 2px;
