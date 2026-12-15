@@ -4,15 +4,16 @@
   z-index: 40;
   background: rgb(44 37 33 / 32%);
 }
-.tea-sheet {
-  position: fixed;
-  left: 0;
-  right: 0;
-  bottom: 0;
+[data-slot='drawer-viewport']:has(.tea-sheet) {
   z-index: 41;
-  margin: 0 auto;
+}
+.tea-sheet {
+  position: relative;
+  width: 100%;
   max-width: 480px;
+  height: fit-content;
   max-height: 88dvh;
+  margin-inline: auto;
   overflow-y: auto;
   background: var(--paper);
   border-radius: 20px 20px 0 0;
